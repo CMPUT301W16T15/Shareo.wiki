@@ -3,5 +3,4 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | Use Case 5.1 | |
 | ---- | ---- |
 | <b>Name</b> | name |
-| <b>Actors</b> | actor1
-actor2 |
+| <b>Actors</b> | actor1</br>actor2 |
