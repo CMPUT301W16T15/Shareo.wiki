@@ -4,16 +4,16 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 | <u>Use Case 1.1</u>  |      |
 | -------------------- | ---- |
-| <b>Name</b>          | name 
-| <b>User Stories</b>  | relevant user stories 
-| <b>Actors</b>        | actor1<br>actor2 
-| <b>Goal</b>          | goal 
-| <b>Trigger</b>       | trigger 
-| <b>Precondition</b>  | precondition 
-| <b>Postcondition</b> | postcondition 
-| <b>BasicFlow</b>     | <b>1</b> step1 
-|                      | <b>2</b> step2 
-|                      | <b>3</b> step3 
+| <b>Name</b>          | name |
+| <b>User Stories</b>  | relevant user stories |
+| <b>Actors</b>        | actor1<br>actor2 |
+| <b>Goal</b>          | goal |
+| <b>Trigger</b>       | trigger |
+| <b>Precondition</b>  | precondition |
+| <b>Postcondition</b> | postcondition |
+| <b>BasicFlow</b>     | <b>1</b> step1 |
+|                      | <b>2</b> step2 |
+|                      | <b>3</b> step3 |
 |                      | ... |
 | <b>Exceptions</b>    | <b>1</b> exception with step 1 |
 |                      | <b>2</b> exception with step2 |
@@ -29,6 +29,24 @@ Here are all the use cases for our application. Tests for the use cases can be f
 # Searching
 
 # Bidding
+
+| <u>Use Case 5.1</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | BidOnThing |
+| <b>User Stories</b>  | 05.01.01 |
+| <b>Actors</b>        | Borrower |
+| <b>Goal</b>          | Notify the owner of the borrower's interest in an item, by placing a $/hr bid. |
+| <b>Trigger</b>       | User selects a thing to bid on. |
+| <b>Precondition</b>  | User wishes to borrow a thing. |
+| <b>Postcondition</b> | The user's bid is submitted to the owner of the thing. |
+| <b>BasicFlow</b>     | <b>1</b> User selects a thing. |
+|                      | <b>2</b> User clicks the bid button. |
+|                      | <b>3</b> Prompt the user to enter a value, in $/hr. |
+|                      | <b>4</b> Accept the user bid. |
+|                      | <b>5</b> Update thing's status to bidded. |
+| <b>Exceptions</b>    | <b>2</b> Thing is not available |
+|                      | <b>3</b> Value is non-numeric |
+| <b>Test Class</b>    | BiddingTest |
 
 # Borrowing
 
