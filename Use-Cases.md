@@ -1,6 +1,8 @@
 Here are all the use cases for our application. Tests for the use cases can be found in the src/app/src/androidTest/java/cmput301w16t15/shareo folder. Each use case will also be listed with the relevant class file for tests.
 
-| Use Case 5.1 | |
+# Template
+
+| Use Case 1.1 | |
 | ---- | ---- |
 | <b>Name</b> | name |
 | <b>User Stories</b> | relevant user stories |
@@ -19,4 +21,18 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | | <b>3.1</b> second exception with step3 |
 | | ... |
 | <b>Test Class</b> | TestClassName |
+
+# Things
+
+# User Profile
+
+# Searching
+
+# Bidding
+
+# Borrowing
+
+# Returning
+
+# Offline Behavior
 
