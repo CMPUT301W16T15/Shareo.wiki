@@ -2,4 +2,4 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 | | |
 | ---- | ---- |
-| Use case name | name |
+| <b>Use case name</b> | name |
