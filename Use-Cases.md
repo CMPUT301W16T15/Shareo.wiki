@@ -25,7 +25,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 # Things
 | <u>User Stories</u>  |US 01.01.01 , US 08.01.01|
 | -------------------- | ---- |
-| <b>Name</b>          | addGame |
+| <b>Name</b>          | AddGame |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | Owner adds a game to their games list with Name, Price per day, Key word, Description.|
 | <b>Trigger</b>       | Owner chooses the Add Game option |
@@ -66,7 +66,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 | <u>User Stories</u>  | US 01.02.01 |
 | -------------------- | ---- |
-| <b>Name</b>          | viewGameList   |
+| <b>Name</b>          | ViewGameList   |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | view all his/her games with some details, such as name, price, genre and key word|
 | <b>Trigger</b>       | Owner wants to see his/her game inventory|
@@ -76,12 +76,12 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>2</b> System shows a listView of his/her games |
 |                      | <b>3</b> Owner can click one of his/her game for more details |
 | <b>Exceptions</b>    |  - Error on getting information from server |
-| <b>Test Class</b>    | TestviewGameList |
+| <b>Test Class</b>    | TestViewGameList |
 
 
 | <u>User Stories</u>  | US 01.03.01 |
 | -------------------- | ---- |
-| <b>Name</b>          | viewGame   |
+| <b>Name</b>          | ViewGame   |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | to show a view of full report of his/her specified game |
 | <b>Trigger</b>       | Owner wants to see more information about a particular game in a game list|
@@ -93,11 +93,11 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>4</b> Owner can click 'delete' to remove|
 |                      | <b>4</b> Owner can click 'Done' to exit, back to game list |
 | <b>Exceptions</b>    | - Error on getting information from server |
-| <b>Test Class</b>    | TestviewGame |
+| <b>Test Class</b>    | TestViewGame |
 
 | <u>User Stories</u>  | US 01.04.01 |
 | -------------------- | ---- |
-| <b>Name</b>          | editGame   |
+| <b>Name</b>          | EditGame   |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | Modify a game's information in owner's inventory, such as name,price per day, ect  |
 | <b>Trigger</b>       | Owner wants change information about a particular game in his inventory|
@@ -110,11 +110,11 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>4</b> system confirms and updates the value to server |
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - invalid inputs  |
-| <b>Test Class</b>    | TesteditGame |
+| <b>Test Class</b>    | TestEditGame |
 
 | <u>User Stories</u>  | US 01.05.01 |
 | -------------------- | ---- |
-| <b>Name</b>          | deleteGame   |
+| <b>Name</b>          | DeleteGame   |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | delete a game in owner's inventory |
 | <b>Trigger</b>       | Owner wants delete a game from his/her inventory|
@@ -128,7 +128,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - the game is renting  |
 |                      | - owner selects cancel  |
-| <b>Test Class</b>    | TestdeleteGame |
+| <b>Test Class</b>    | TestDeleteGame |
 # User Profile
 | <u>User Stories</u>  | US 03.01.01 |
 | -------------------- | ---- |
@@ -145,11 +145,11 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - the username has been taken  |
 |                      | - invalid contact information  |
-| <b>Test Class</b>    | TestcreateProfile |
+| <b>Test Class</b>    | TestCreateProfile |
 
 | <u>User Stories</u>  | US 03.02.01 |
 | -------------------- | ---- |
-| <b>Name</b>          | editProfile   |
+| <b>Name</b>          | EditProfile   |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | Allow user to modify his/her contact information |
 | <b>Trigger</b>       | User chooses Edit profile in setting|
@@ -162,11 +162,11 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - invalid contact information  |
 |                      | - users clicks cancel  |
-| <b>Test Class</b>    | TesteditProfile |
+| <b>Test Class</b>    | TestEditProfile |
 
 | <u>User Stories</u>  | US 03.02.01 |
 | -------------------- | ---- |
-| <b>Name</b>          | showContact |
+| <b>Name</b>          | ShowContact |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | when a username is presented for a thing, show its contact information. |
 | <b>Trigger</b>       | User clicks on a username|
