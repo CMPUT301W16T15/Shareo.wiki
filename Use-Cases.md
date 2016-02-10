@@ -201,7 +201,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>6</b> Borrower select the search option. |
 |                      | <b>7</b> System will retrieve filtered data |
 |                      | <b>8</b> Borrower can view all games unborrowed along with their name, description, game  
-|                      | type, owner username, and game status |
+|                      | type, owner username, number of players, and game status |
 | <b>Exceptions</b>    | <b>1</b> If borrower is not currently connected to the internet, |
 |                      | <b>1.1</b> Retrieve corresponding game data from borrower's local filesystem. |
 |                      | <b>1.2</b> Go to step 3 |
