@@ -2,7 +2,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 # Template
 
-| <u>Use Case 1.1</u>  |      |
+| </u>Use Case 1.1</u>  |      |
 | -------------------- | ---- |
 | <b>Name</b>          | name |
 | <b>User Stories</b>  | relevant user stories |
