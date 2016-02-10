@@ -197,14 +197,16 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>3</b> Prompt the user to enter a value, in $/hr. |
 |                      | <b>4</b> Accept the user bid. |
 |                      | <b>5</b> Update thing's status to bidded. |
-| <b>Exceptions</b>    | <b>2</b> Thing is not available |
-|                      | <b>3</b> Value is non-numeric |
+| <b>Exceptions</b>    | <b>2</b> Thing is not available. |
+|                      | <b>2.1</b> System informs user of error. |
+|                      | <b>3</b> Value is non-numeric. |
+|                      | <b>3.1</b> System informs user of error. |
 | <b>Test Class</b>    | BiddingTest |
 
 | <u>Use Case 5.2</u>  |      |
 | -------------------- | ---- |
 | <b>Name</b>          | ViewUserBids |
-| <b>User Stories</b>  | 05.01.01 |
+| <b>User Stories</b>  | 05.02.01 |
 | <b>Actors</b>        | Borrower |
 | <b>Goal</b>          | View a list of all items bid upon. |
 | <b>Trigger</b>       | User selects their current bids. |
@@ -213,6 +215,47 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>BasicFlow</b>     | <b>1</b> User selects to see their bid history. |
 |                      | <b>2</b> System displays a list of all things with pending bids. |
 |                      | <b>3</b> User selects any thing, to see more detailed information. |
+| <b>Test Class</b>    | BiddingTest |
+
+| <u>Use Case 5.3</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | ViewMyThingBids |
+| <b>User Stories</b>  | 05.03.01, 05.04.01, 05.05.01 |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | View a list of all items that others have bid on. |
+| <b>Trigger</b>       | Owner selects to the things they have that are bid on. |
+| <b>Precondition</b>  | Owner wants to review bids placed by other users on their things. |
+| <b>Postcondition</b> | Owner is notified of new bids, and can view their bids. |
+| <b>BasicFlow</b>     | <b>1</b> Owner selects to see their things with bids. |
+|                      | <b>2</b> System displays a list of all things with bids. |
+|                      | <b>3</b> System marks things that have new bids, unviewed by the owner. |
+|                      | <b>4</b> Owner selects a thing. |
+|                      | <b>5</b> System displays information about the item, and all bids placed on it. |
+| <b>Test Class</b>    | BiddingTest |
+
+| <u>Use Case 5.4</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | AcceptOrDeclineBids |
+| <b>User Stories</b>  | 05.06.01 |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | Accept a bid for one borrower, or refuse a borrower's bid. |
+| <b>Trigger</b>       | Owner selects an thing that another user has bid on. |
+| <b>Precondition</b>  | Owner wishes to lend a thing, or decline an offer. |
+| <b>Postcondition</b> | All affected users are notified of the result of their bid. |
+| <b>BasicFlow</b>     | <b>1</b> Owner selects a thing. |
+|                      | <b>2</b> System displays information, and a list of bids. |
+|                      | <b>3</b> Owner selects a bid. |
+|                      | <b>4</b> Owner hits accept or decline button. |
+|                      |   <b>4.1</b> Owner accepts bid. |
+|                      |     <b>4.1.1</b> All bids other than the accepted bid are declined. |
+|                      |     <b>4.1.2</b> Users who had their bids declined are notified. |
+|                      |     <b>4.1.3</b> User with accepted bid is notified. |
+|                      |     <b>4.1.4</b> Thing changes status to borrowed. |
+|                      |     <b>4.1.5</b> Thing removes all bids on it. |
+|                      |   <b>4.2</b> Owner declines bid. |
+|                      |     <b>4.2.1</b> User whose bid is declined is notified. |
+|                      |     <b>4.2.2</b> Thing removes bid. |
+|                      | <b>5</b> Owner is returned to view of thing, with updated information. |
 | <b>Test Class</b>    | BiddingTest |
 
 # Borrowing
