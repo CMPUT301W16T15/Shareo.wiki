@@ -100,7 +100,24 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | BiddingTest |
 
 # Borrowing
-
+| <u>Use Case 6.1</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | viewBorrowedList |
+| <b>User Stories</b>  | 06.01.01 |
+| <b>Actors</b>        | Borrower |
+| <b>Goal</b>          | Borrower can view a list of games that they are currently borrowing. |
+| <b>Trigger</b>       | Borrower clicks the borrowing games option |
+| <b>Precondition</b>  | Borrower is currently successfully authenticated to the server. |
+| <b>Postcondition</b> | On success, the borrowed game(s) will be displayed. |
+| <b>BasicFlow</b>     | <b>1</b> Borrower clicks the borrowing games option. |
+|                      | <b>2</b> System requests corresponding data from the server.
+|                      | <b>3</b> System re-directs borrower to borrowed games list |
+ |                     | <b>4</b> System displays list of gamess with their game names, game descriptions, and the username of the previous game owner. |
+| <b>Exceptions</b>    | <b>2a</b> Borrower is not currently borrowing any games|
+|                      | <b>2.1a</b System displays a "Borrowed games not found" message. |
+|                      | <b>2b</b>  Borrower is not connected to the server. |
+|                      | <b>2.1b</b> System will request borrowed game data from borrower's local filesystem. |
+|                      | <b>2.2b</b> Go to step 3 |
 # Returning
 | <u>Use Case 7.1</u>  |      |
 | -------------------- | ---- |
