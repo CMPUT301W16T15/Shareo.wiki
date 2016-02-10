@@ -253,8 +253,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>5</b> Owner checkmarks all returned game(s) that he wants to set as available as "Mark |                      | as available" |
 |                      | <b>6</b> Owner clicks the save option.|
 |                      | <b>7</b> System changes the status of the returned game(s) from Returned to Available. |
-| <b>Exceptions</b>    |
-|                      | <b>2a</b> If the owner has no games whose status is listed as returned, |
+| <b>Exceptions</b>    | <b>2a</b> If the owner has no games whose status is listed as returned, |
 |                      | <b>2.1a</b> No returned games message is displayed |
 |                      |
 |                      | <b>2b</b> :If the server cannot be contacted, then : |
