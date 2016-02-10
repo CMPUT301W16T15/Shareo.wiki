@@ -23,7 +23,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestClassName |
 
 # Things
-| <u>Use Case 1.01</u>  |      |
+| <u>Use Case 1.01</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | addGame |
 | <b>User Stories</b>  | US 01.01.01 , US 08.01.01  |
