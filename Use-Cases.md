@@ -129,7 +129,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>3</b> System re-directs borrower to borrowed games list |
  |                     | <b>4</b> System displays list of gamess with their game names, game descriptions, and the username of the previous game owner. |
 | <b>Exceptions</b>    | <b>2a</b> Borrower is not currently borrowing any games|
-|                      | <b>2.1a</b System displays a "Borrowed games not found" message. |
+|                      | <b>2.1a</b> System displays a "Borrowed games not found" message. |
 |                      | <b>2b</b>  Borrower is not connected to the server. |
 |                      | <b>2.1b</b> System will request borrowed game data from borrower's local filesystem. |
 |                      | <b>2.2b</b> Go to step 3 |
