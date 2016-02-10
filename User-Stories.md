@@ -19,6 +19,7 @@ As an owner, I want to modify a card game in my inventory.
 US 01.05.01
 
 As an owner, I want to delete a card game in my inventory.
+
 ==User profile==
 
 US 03.01.01
