@@ -23,17 +23,17 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestClassName |
 
 # Things
-| <u>Use Case 1.1</u>  |      |
+| <u>Use Case 1.01</u>  |      |
 | -------------------- | ---- |
 | <b>Name</b>          | addGame |
 | <b>User Stories</b>  | US 01.01.01 , US 08.01.01  |
 | <b>Actors</b>        | Owner |
-| <b>Goal</b>          | Owner adds a game to their games list.|
+| <b>Goal</b>          | Owner adds a game to their games list with Name, price per day, description.|
 | <b>Trigger</b>       | Owner chooses the Add Game option |
 | <b>Precondition</b>  | Owner has authenticated successfully with the server. |
 | <b>Postcondition</b> | On success, the game is added to the owner's game list |
 | <b>BasicFlow</b>     | <b>1</b> Owner chooess Add Game option |
-|                      | <b>2</b> System prompts the owner for the game name, number of players, game genre, game keywords, game description |
+|                      | <b>2</b> System prompts the owner for the game name, number of players, game genre, game keywords, price per day, game description |
 |                      | <b>3</b> Owner adds the game. |
 |                      | <b>4</b> System stores the game on the server. |
 |                      | <b>5</b> System re-directs owner to his game list page. |
@@ -60,7 +60,6 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>4.1</b>  A "cannot connect to server" message is displayed |
 |                      | <b>4.2</b> System stores the game on the owner's local system. |
 |                      | <b>4.3</b> System re-directs owners to his game list page. |
-
 | <b>Test Class</b>    | TestClassName |
 # User Profile
 
@@ -129,4 +128,3 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | 4.1 : The system notifies the owner that he must check a game to be marked as available for |                      | any changes to be saved. |
 
 # Offline Behavior
-
