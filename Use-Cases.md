@@ -204,11 +204,38 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Exceptions</b>    | <b>1</b> If borrower is not currently connected to the internet, |
 |                      | <b>1.1</b> Retrieve corresponding game data from borrower's local filesystem. |
 |                      | <b>1.2</b> Go to step 3 |
-|                      | <b>6</b> If the borrower fails to select the view unborrowed games option or fails to filter  |                      | by additional criteria, |
-|                      | <b>6.1</b> System displays error message that the borrower must either select unborrowed 
-|                      | games or filter by additional criteria. |
+|                      | <b>6</b> If the borrower fails to select the view unborrowed games option or fails to filter  |                      | by additional criteria (such as view my games which have been bidded on), |
+|                      | <b>6.1</b> System displays error message that the borrower must select additional search                 |                      | criteria |
 |                      | <b>6.2</b> If borrower is now successful, go to step 7. |
 | <b>Test Class</b>    | SearchUnborrowedGames |
+|                      |
+| </u>Use Case 4.2</u> |      |
+| -------------------- | ---- |
+| <b>Name</b>          | searchForBiddedGames |
+| <b>User Stories</b>  | US 04.03 |
+|                      |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | Owner gets a list of his/her games that have been bidded on|
+| <b>Trigger</b>       | Owner selects the search for games option |
+| <b>Precondition</b>  | Owner has authenticated successfully to the server |
+| <b>Postcondition</b> | Owner sees a list of his/her games that have been bidded on |
+| <b>BasicFlow</b>     | <b>1</b> Owner selects the search for games option |
+|                      | <b>2</b> System gets data from the server. |
+|                      | <b>3</b> System re-directs owner to a search menu  |
+|                      | <b>4</b> Owner selects the view games that I own which have been bidded on option |
+|                      | <b>5</b> Owner may optionally additionally filter by
+|                      | Game name, game keywords, game type |
+|                      | <b>6</b> Owner select the search option. |
+|                      | <b>7</b> System will retrieve filtered data |
+|                      | <b>8</b> Owner can view all owned games bidded on along with their name, description, game  
+|                      | type, owner username, number of players, and game status |
+| <b>Exceptions</b>    | <b>1</b> If owner is not currently connected to the internet, |
+|                      | <b>1.1</b> Retrieve corresponding game data from borrower's local filesystem. |
+|                      | <b>1.2</b> Go to step 3 |
+|                      | <b>6</b> If the owner fails to select the view bidded games option or fails to filter                      |                      | by additional crieteria(such as view games unborrowed games),
+|                      | <b>6.1</b> System displays error message that the owner must select valid search criteria. |
+|                      | <b>6.2</b> If owner is now successful, go to step 7. |
+| <b>Test Class</b>    | SearchBiddedGames |
 # Bidding
 
 | <u>Use Case 5.1</u>  |      |
