@@ -130,18 +130,23 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Precondition</b>  | Owner has authenticated successfully with the server. |
 | <b>Postcondition</b> | On success, the returned game(s) status is changed to available. |
 | <b>Basic Flow</b>    | <b>1</b> Owner chooses the view returned games option. |
-|                      | 2. System displays the list of returned game(s) after contacting server if it's possible to |                      | display any for the current owner. |
-|                      | 3. Owner checkmarks all returned game(s) that he wants to set as available as "Mark |                      | as available" |
-|                      | 4. Owner clicks the save button |
-|                      | 5. System changes the status of the returned game(s) from Returned to Available. |
+|                      | <b>2</b> System requests corresponding data from the server. |
+|                      | <b>3</b> System re-directs owner to returned games list |
+|                      | <b>4</b>. System displays the list of returned game(s) after contacting server
+|                      | 5. Owner checkmarks all returned game(s) that he wants to set as available as "Mark |                      | as available" |
+|                      | 6. Owner clicks the save option.|
+|                      | 7. System changes the status of the returned game(s) from Returned to Available. |
 | <b>Exceptions</b>    |
 |                      | 2a : If the owner has no games whose status is listed as returned, |
 |                      | 2.1a : No returned games message is displayed |
 |                      |
 |                      | 2b :If the server cannot be contacted, then : |
 |                      | 2.1b : A "cannot connect to server" message is displayed |
-|                      |
-|                      | 4.: If the owner clicks the save button without first checking any returned game(s) to be  |                      | marked as available, |
-|                      | 4.1 : The system notifies the owner that he must check a game to be marked as available for |                      | any changes to be saved. |
+|                      | 2.2b : System will request owner's returned games from owner's local filesystem. |
+|                      | 2.3b : Go to step 3 
+|                      | 6a.: If the owner clicks the save button without first checking any returned game(s) to be  |                      | marked as available, |
+|                      | 6.1a : The system notifies the owner that he must check a game to be marked as available | |                      | any changes to be saved. |
+|                      | 6b : If the owner is not connected to the internet after checking a game to be marked as |                      | available |
+|                      | 6.1b : The system will save the changes to the owner's local filesystem instead. |
 
 # Offline Behavior
