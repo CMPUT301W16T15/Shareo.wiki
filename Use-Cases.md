@@ -61,6 +61,21 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>4.2</b> System stores the game on the owner's local system. |
 |                      | <b>4.3</b> System re-directs owners to his game list page. |
 | <b>Test Class</b>    | TestAddGame |
+
+| <u>Use Case 1.1 </u> |      |
+| -------------------- | ---- |
+| <b>Name</b>          | viewGame |
+| <b>User Stories</b>  | US 01.02.01   |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | to show a view of full report of his/her specified game |
+| <b>Trigger</b>       | Owner wants to see more information about a particular game in a game list|
+| <b>Precondition</b>  | the game is in owner's inventory |
+| <b>Postcondition</b> | On success, the owner can see a view of his/her game |
+| <b>BasicFlow</b>     | <b>1</b> Owner chooess one game of his/her game list |
+|                      | <b>2</b> System shows all information of the chosen game |
+|                      | <b>3</b> Owner can click 'OK' to exit, back to game list |
+| <b>Exceptions</b>    | <b>2a</b> Error on getting information from server |
+| <b>Test Class</b>    | TestviewGame |
 # User Profile
 
 # Searching
