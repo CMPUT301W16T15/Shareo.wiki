@@ -130,7 +130,53 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | - owner selects cancel  |
 | <b>Test Class</b>    | TestdeleteGame |
 # User Profile
+| <u>User Stories</u>  | US 03.01.01 |
+| -------------------- | ---- |
+| <b>Name</b>          | CreatProfile   |
+| <b>Actors</b>        | User |
+| <b>Goal</b>          | Create an unique username with contact information |
+| <b>Trigger</b>       | User chooses Register in mainpage|
+| <b>Precondition</b>  | The User does not register before|
+| <b>Postcondition</b> | On success, the user is created, username and contact information have been added to server.|
+| <b>BasicFlow</b>     | <b>1</b> User clicks Sign in option|
+|                      | <b>2</b> User inputs username and contact information, then clicks register |
+|                      | <b>3</b> system saves inputs to server, prompt successful  |
+|                      | <b>4</b> system redirect user to main page |
+| <b>Exceptions</b>    | - Error on loading/savng information from server |
+|                      | - the username has been taken  |
+|                      | - invalid contact information  |
+| <b>Test Class</b>    | TestcreateProfile |
 
+| <u>User Stories</u>  | US 03.02.01 |
+| -------------------- | ---- |
+| <b>Name</b>          | editProfile   |
+| <b>Actors</b>        | User |
+| <b>Goal</b>          | Allow user to modify his/her contact information |
+| <b>Trigger</b>       | User chooses Edit profile in setting|
+| <b>Precondition</b>  | User has been successfully created|
+| <b>Postcondition</b> | On success, the user's profile is edited, contact information have been updated to server and setting.|
+| <b>BasicFlow</b>     | <b>1</b> User clicks Edit profile option in setting page|
+|                      | <b>2</b> User inputs new contact information, then clicks save or cancel |
+|                      | <b>3</b> system confirms and saves inputs to server, prompt successful (or something goes wrong) |
+|                      | <b>4</b> system redirect user to setting page |
+| <b>Exceptions</b>    | - Error on loading/savng information from server |
+|                      | - invalid contact information  |
+|                      | - users clicks cancel  |
+| <b>Test Class</b>    | TesteditProfile |
+
+| <u>User Stories</u>  | US 03.02.01 |
+| -------------------- | ---- |
+| <b>Name</b>          | showContact |
+| <b>Actors</b>        | User |
+| <b>Goal</b>          | when a username is presented for a thing, show its contact information. |
+| <b>Trigger</b>       | User clicks on a username|
+| <b>Precondition</b>  | User has been successfully created|
+| <b>Postcondition</b> | On success, the user is able to use its contact information|
+| <b>BasicFlow</b>     | <b>1</b> User clicks on a username|
+|                      | <b>2</b> system shows its contact information |
+|                      | <b>3</b> the User will be back to previous page if he/she clicks Done  |
+| <b>Exceptions</b>    | - Error on loading/savng information from server |
+| <b>Test Class</b>    | TestShowContact|
 # Searching
 
 # Bidding
