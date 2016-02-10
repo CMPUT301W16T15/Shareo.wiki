@@ -75,7 +75,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>BasicFlow</b>     | <b>1</b> Owner chooess the Inventory option |
 |                      | <b>2</b> System shows a listView of his/her games |
 |                      | <b>3</b> Owner can click one of his/her game for more details |
-| <b>Exceptions</b>    | <b>2a</b> Error on getting information from server |
+| <b>Exceptions</b>    |  - Error on getting information from server |
 | <b>Test Class</b>    | TestviewGameList |
 
 
@@ -91,7 +91,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>2</b> System shows all information of the chosen game |
 |                      | <b>3</b> Owner can click 'edit' to change game's description |
 |                      | <b>4</b> Owner can click 'Done' to exit, back to game list |
-| <b>Exceptions</b>    | <b>2a</b> Error on getting information from server |
+| <b>Exceptions</b>    | - Error on getting information from server |
 | <b>Test Class</b>    | TestviewGame |
 
 | <u>User Stories</u>  | US 01.04.01 |
