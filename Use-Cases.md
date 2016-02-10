@@ -25,7 +25,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 # Things
 | <u>Use Case 1.1</u>  |      |
 | -------------------- | ---- |
-| <b>Name</b>          | Owner adds a game to their games list. |
+| <b>Name</b>          | addGame |
 | <b>User Stories</b>  | US 01.01.01 , US 08.01.01  |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | Owner adds a game to their games list.|
