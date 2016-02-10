@@ -1,6 +1,7 @@
 ##Things
 
-US 01.01.01\n
+US 01.01.01
+
 As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
 
 US 01.02.01
