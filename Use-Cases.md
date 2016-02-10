@@ -180,7 +180,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 | <b>Test Class</b>    | TestShowContact|
 # Searching
-| </u>Use Case 1.1</u> |      |
+| </u>Use Case 4.1</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | searchForUnborrowedGames |
 | <b>User Stories</b>  | US 04.01 |
@@ -194,8 +194,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>BasicFlow</b>     | <b>1</b> Borrower selects the search for games option |
 |                      | <b>2</b> System gets data from the server. |
 |                      | <b>3</b> System re-directs borrower to a search menu  |
-|                      | <b>4</b> Borrower selects the view unborrowed games 
-|                      | option |
+|                      | <b>4</b> Borrower selects the view unborrowed games option |
 |                      | <b>5</b> Borrower may optionally additionally filter by
 |                      | Game name, game keywords, game type |
 |                      | <b>6</b> Borrower select the search option. |
