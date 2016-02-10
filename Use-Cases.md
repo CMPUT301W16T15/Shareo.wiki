@@ -23,7 +23,45 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestClassName |
 
 # Things
+| <u>Use Case 1.1</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | Owner adds a game to their games list. |
+| <b>User Stories</b>  | US 01.01.01 , US 08.01.01  |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | Owner adds a game to their games list.|
+| <b>Trigger</b>       | Owner chooses the Add Game option |
+| <b>Precondition</b>  | Owner has authenticated successfully with the server. |
+| <b>Postcondition</b> | On success, the game is added to the owner's game list |
+| <b>BasicFlow</b>     | <b>1</b> Owner chooess Add Game option |
+|                      | <b>2</b> System prompts the owner for the game name, number of players, game genre, game keywords, game description |
+|                      | <b>3</b> Owner adds the game. |
+|                      | <b>4</b> System stores the game on the server. |
+|                      | <b>5</b> System re-directs owner to his game list page. |
+| <b>Exceptions</b>    | <b>3a</b> Game name is missing |
+|                      | <b>3.1a</b> System notifies owner to fill out the game name |
+|                      | <b>3.2a</b> If successful, go to step 4. |
+|                      |
+|                      | <b>3b</b> Number of players is missing  |
+|                      | <b>3.1</b> System notifies owner to fill out the number of players. |
+|                      | <b>3.2</b> If successful, go to step 4. |
+|                      | 
+|                      | <b>3c</b> Game genre is missing |
+|                      | <b>3.1c</b> System notifies owner to fill out the game genre. |
+|                      | <b>3.2c</b> If successful, go to step 4. |
+|                      |
+|                      | <b>3d</b> Game keywords are missing |
+|                      | <b>3.1d</b> System notifies owner to fill out the game keywords. |
+|                      | <b>3.2d</b> If successful, go to step 4. |
+|                      |
+|                      | <b>3e</b> Game description is missing |
+|                      | <b>3.1e</b> System notifies the owner to fill out the game description |
+|                      | <b>3.2e </b> If successful, go to step 4. |
+|                      | <b>4</b> Owner has no connection to the server. |
+|                      | <b>4.1</b>  A "cannot connect to server" message is displayed |
+|                      | <b>4.2</b> System stores the game on the owner's local system. |
+|                      | <b>4.3</b> System re-directs owners to his game list page. |
 
+| <b>Test Class</b>    | TestClassName |
 # User Profile
 
 # Searching
