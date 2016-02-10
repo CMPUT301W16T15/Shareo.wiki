@@ -69,6 +69,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <u>User Stories</u>  | US 01.02.01 |
 | -------------------- | ---- |
 | <b>Name</b>          | ViewGameList   |
+| <b>User Stories</b>  | US 01.02.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | view all his/her games with some details, such as name, price, genre and key word|
 | <b>Trigger</b>       | Owner wants to see his/her game inventory|
@@ -84,6 +85,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <u>User Stories</u>  | US 01.03.01 |
 | -------------------- | ---- |
 | <b>Name</b>          | ViewGame   |
+| <b>User Stories</b>  | US 01.03.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | to show a view of full report of his/her specified game |
 | <b>Trigger</b>       | Owner wants to see more information about a particular game in a game list|
@@ -100,6 +102,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <u>User Stories</u>  | US 01.04.01 |
 | -------------------- | ---- |
 | <b>Name</b>          | EditGame   |
+| <b>User Stories</b>  | US 01.04.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | Modify a game's information in owner's inventory, such as name,price per day, ect  |
 | <b>Trigger</b>       | Owner wants change information about a particular game in his inventory|
@@ -117,6 +120,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <u>User Stories</u>  | US 01.05.01 |
 | -------------------- | ---- |
 | <b>Name</b>          | DeleteGame   |
+| <b>User Stories</b>  | US 01.05.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | delete a game in owner's inventory |
 | <b>Trigger</b>       | Owner wants delete a game from his/her inventory|
@@ -135,6 +139,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <u>User Stories</u>  | US 03.01.01 |
 | -------------------- | ---- |
 | <b>Name</b>          | CreatProfile   |
+| <b>User Stories</b>  | US 03.01.01 |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | Create an unique username with contact information |
 | <b>Trigger</b>       | User chooses Register in mainpage|
@@ -152,6 +157,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <u>User Stories</u>  | US 03.02.01 |
 | -------------------- | ---- |
 | <b>Name</b>          | EditProfile   |
+| <b>User Stories</b>  | US 03.02.01 |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | Allow user to modify his/her contact information |
 | <b>Trigger</b>       | User chooses Edit profile in setting|
@@ -169,6 +175,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <u>User Stories</u>  | US 03.02.01 |
 | -------------------- | ---- |
 | <b>Name</b>          | ShowContact |
+| <b>User Stories</b>  | US 03.02.01 |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | when a username is presented for a thing, show its contact information. |
 | <b>Trigger</b>       | User clicks on a username|
