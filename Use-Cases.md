@@ -66,7 +66,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 
 
-| <u>User Stories</u>  | US 01.02.01 |
+| </u>Use Case 1.2</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | ViewGameList   |
 | <b>User Stories</b>  | US 01.02.01 |
@@ -82,7 +82,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestViewGameList |
 
 
-| <u>User Stories</u>  | US 01.03.01 |
+| </u>Use Case 1.3</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | ViewGame   |
 | <b>User Stories</b>  | US 01.03.01 |
@@ -99,7 +99,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Exceptions</b>    | - Error on getting information from server |
 | <b>Test Class</b>    | TestViewGame |
 
-| <u>User Stories</u>  | US 01.04.01 |
+| </u>Use Case 1.4</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | EditGame   |
 | <b>User Stories</b>  | US 01.04.01 |
@@ -117,7 +117,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | - invalid inputs  |
 | <b>Test Class</b>    | TestEditGame |
 
-| <u>User Stories</u>  | US 01.05.01 |
+| </u>Use Case 1.5</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | DeleteGame   |
 | <b>User Stories</b>  | US 01.05.01 |
@@ -136,7 +136,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | - owner selects cancel  |
 | <b>Test Class</b>    | TestDeleteGame |
 # User Profile
-| <u>User Stories</u>  | US 03.01.01 |
+| </u>Use Case 3.1</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | CreatProfile   |
 | <b>User Stories</b>  | US 03.01.01 |
@@ -154,7 +154,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | - invalid contact information  |
 | <b>Test Class</b>    | TestCreateProfile |
 
-| <u>User Stories</u>  | US 03.02.01 |
+| </u>Use Case 3.2</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | EditProfile   |
 | <b>User Stories</b>  | US 03.02.01 |
@@ -172,10 +172,10 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | - users clicks cancel  |
 | <b>Test Class</b>    | TestEditProfile |
 
-| <u>User Stories</u>  | US 03.02.01 |
+| </u>Use Case 3.3</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | ShowContact |
-| <b>User Stories</b>  | US 03.02.01 |
+| <b>User Stories</b>  | US 03.03.01 |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | when a username is presented for a thing, show its contact information. |
 | <b>Trigger</b>       | User clicks on a username|
