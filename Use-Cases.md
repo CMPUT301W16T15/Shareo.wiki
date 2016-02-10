@@ -23,7 +23,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestClassName |
 
 # Things
-| <u>User Stories</u>  |US 01.01.01 , US 08.01.01|
+| <u>User Stories</u>  |US 01.01.01|
+|                      |US 08.01.01|
 | -------------------- | ---- |
 | <b>Name</b>          | AddGame |
 | <b>Actors</b>        | Owner |
@@ -262,7 +263,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>6a</b> If the owner clicks the save button without first checking any returned game(s) to |                      | marked as available, |
 |                      | <b>6.1a</b> The system notifies the owner that he must check a game to be marked as  |                      |                      | available to have any changes to be saved. |
 |                      | <b>6b</b> If the owner is not connected to the internet after checking a game to be marked  |                      |  as available |
-|                      | 6.1b : The system will save the changes to the owner's local filesystem instead. |
+|                      | <b>6.1b</b> The system will save the changes to the owner's local filesystem instead. |
+| <b>Test Class</b>    | ReturningTest |
 
 # Offline Behavior
 See Usecase 1.1
