@@ -89,7 +89,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Postcondition</b> | On success, the owner can see a view of his/her game |
 | <b>BasicFlow</b>     | <b>1</b> Owner chooess one game of his/her game list |
 |                      | <b>2</b> System shows all information of the chosen game |
-|                      | <b>3</b> Owner can click 'edit' to change game's description |
+|                      | <b>3</b> Owner can click 'edit' to modify game's information |
+|                      | <b>4</b> Owner can click 'delete' to remove|
 |                      | <b>4</b> Owner can click 'Done' to exit, back to game list |
 | <b>Exceptions</b>    | - Error on getting information from server |
 | <b>Test Class</b>    | TestviewGame |
@@ -108,8 +109,26 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>3</b> Owner inputs new information,and click save  |
 |                      | <b>4</b> system confirms and updates the value to server |
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
-|                      | - Owner inputs new information for the game,and  click save  |
-| <b>Test Class</b>    | TestviewGame |
+|                      | - invalid inputs  |
+| <b>Test Class</b>    | TesteditGame |
+
+| <u>User Stories</u>  | US 01.05.01 |
+| -------------------- | ---- |
+| <b>Name</b>          | deleteGame   |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | delete a game in owner's inventory |
+| <b>Trigger</b>       | Owner wants delete a game from his/her inventory|
+| <b>Precondition</b>  | The game is in owner's inventory and server|
+| <b>Postcondition</b> | On success, the game is delete from server.|
+|                      | the game is removed from owner's inventory|
+| <b>BasicFlow</b>     | <b>1</b> Owner navigates to viewGame screen, clicks delete option |
+|                      | <b>2</b> System need to confirms if the owner wants to delete or not |
+|                      | <b>3</b> Owner confirms  |
+|                      | <b>4</b> system deletes the game from server and inventory |
+| <b>Exceptions</b>    | - Error on loading/savng information from server |
+|                      | - the game is renting  |
+|                      | - owner selects cancel  |
+| <b>Test Class</b>    | TestdeleteGame |
 # User Profile
 
 # Searching
