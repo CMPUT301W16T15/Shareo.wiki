@@ -103,28 +103,30 @@ Here are all the use cases for our application. Tests for the use cases can be f
 # Borrowing
 
 # Returning
-<b>Name</b> : returnToAvailable
-<b>User Stories</b> : 07.01.01
-<b>Primary Actor</b> : Owner
-<b>Goal</b> : Owner can set a returned game to available.
-<b>Trigger</b> : Owner selects the View Returned Games option.
-<b>Precondition</b> : Owner has authenticated successfully with the server.
-<b>Postcondition</b> : On success, the returned game(s) status is changed to available.
-<b>Basic Flow</b> :
-1. Owner chooses the view returned games option.
-2. System displays the list of returned game(s) after contacting server if it's possible to display any for the current owner.
-3. Owner checkmarks all returned game(s) that he wants to set as available as "Mark as available"
-4. Owner clicks the save button.
-5. System changes the status of the returned game(s) from Returned to Available.
-Exceptions: 2a : If the owner has no games whose status is listed as returned,
-2.1a : No returned games message is displayed
-
-2b :If the server cannot be contacted, then :
-2.1b : A "cannot connect to server" message is displayed
-
-4.: If the owner clicks the save button without first checking any returned game(s) to be marked as available,
-4.1 : The system notifies the owner that he must check a game to be marked as available for any changes to be saved.
-
+| <u>Use Case 7.1</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | returnToAvailable |
+| <b>User Stories</b>  | 07.01.01 |
+|                      |
+| <b>Primary Actor</b> | Owner |
+| <b>Goal</b>          | Owner can set a returned game to available. |
+| <b>Trigger</b>       | Owner selects the View Returned Games option. |
+| <b>Precondition</b>  | Owner has authenticated successfully with the server. |
+| <b>Postcondition</b> | On success, the returned game(s) status is changed to available. |
+| <b>Basic Flow</b>    | <b>1</b> Owner chooses the view returned games option. |
+|                      | 2. System displays the list of returned game(s) after contacting server if it's possible to |                      | display any for the current owner. |
+|                      | 3. Owner checkmarks all returned game(s) that he wants to set as available as "Mark |                      | as available" |
+|                      | 4. Owner clicks the save button |
+|                      | 5. System changes the status of the returned game(s) from Returned to Available. |
+| <b>Exceptions</b>    |
+|                      | 2a : If the owner has no games whose status is listed as returned, |
+|                      | 2.1a : No returned games message is displayed |
+|                      |
+|                      | 2b :If the server cannot be contacted, then : |
+|                      | 2.1b : A "cannot connect to server" message is displayed |
+|                      |
+|                      | 4.: If the owner clicks the save button without first checking any returned game(s) to be  |                      | marked as available, |
+|                      | 4.1 : The system notifies the owner that he must check a game to be marked as available for |                      | any changes to be saved. |
 
 # Offline Behavior
 
