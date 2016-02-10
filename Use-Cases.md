@@ -48,6 +48,20 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>3</b> Value is non-numeric |
 | <b>Test Class</b>    | BiddingTest |
 
+| <u>Use Case 5.2</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | ViewUserBids |
+| <b>User Stories</b>  | 05.01.01 |
+| <b>Actors</b>        | Borrower |
+| <b>Goal</b>          | View a list of all items bid upon. |
+| <b>Trigger</b>       | User selects their current bids. |
+| <b>Precondition</b>  | User wants to review currently placed bids, that have not been declined. |
+| <b>Postcondition</b> | User can review their bids. |
+| <b>BasicFlow</b>     | <b>1</b> User selects to see their bid history. |
+|                      | <b>2</b> System displays a list of all things with pending bids. |
+|                      | <b>3</b> User selects any thing, to see more detailed information. |
+| <b>Test Class</b>    | BiddingTest |
+
 # Borrowing
 
 # Returning
