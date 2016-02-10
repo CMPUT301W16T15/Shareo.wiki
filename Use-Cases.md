@@ -23,7 +23,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestClassName |
 
 # Things
-| <u>Use Case 1.01 </u> |      |
+| <u>Use Case 1.1 </u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | addGame |
 | <b>User Stories</b>  | US 01.01.01 , US 08.01.01  |
@@ -60,7 +60,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>4.1</b>  A "cannot connect to server" message is displayed |
 |                      | <b>4.2</b> System stores the game on the owner's local system. |
 |                      | <b>4.3</b> System re-directs owners to his game list page. |
-| <b>Test Class</b>    | TestClassName |
+| <b>Test Class</b>    | TestAddGame |
 # User Profile
 
 # Searching
