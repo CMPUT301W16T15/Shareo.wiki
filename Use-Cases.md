@@ -23,9 +23,11 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestClassName |
 
 # Things
-| <u>User Stories</u>  |US 01.01.01 US 08.01.01 |
+| </u>Use Case 1.1</u> |      |
 | -------------------- | ---- |
 | <b>Name</b>          | AddGame |
+| <b>User Stories</b>  |US 01.01.01 |
+|                      |US 08.01.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | Owner adds a game to their games list with Name, Price per day, Key word, Description.|
 | <b>Trigger</b>       | Owner chooses the Add Game option |
