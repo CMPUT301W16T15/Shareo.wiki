@@ -327,15 +327,40 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Trigger</b>       | Borrower clicks the borrowing games option |
 | <b>Precondition</b>  | Borrower is currently successfully authenticated to the server. |
 | <b>Postcondition</b> | On success, the borrowed game(s) will be displayed. |
-| <b>BasicFlow</b>     | <b>1</b> Borrower clicks the borrowing games option. |
+| <b>BasicFlow</b>     | <b>1</b> Borrower clicks the view games option. |
 |                      | <b>2</b> System requests corresponding data from the server.
-|                      | <b>3</b> System re-directs borrower to borrowed games list |
- |                     | <b>4</b> System displays list of gamess with their game names, game descriptions, and the username of the previous game owner. |
-| <b>Exceptions</b>    | <b>2a</b> Borrower is not currently borrowing any games|
-|                      | <b>2.1a</b> System displays a "Borrowed games not found" message. |
-|                      | <b>2b</b>  Borrower is not connected to the server. |
-|                      | <b>2.1b</b> System will request borrowed game data from borrower's local filesystem. |
-|                      | <b>2.2b</b> Go to step 3 |
+|                      | <b>3</b> System displays a menu containing an option to view owned games as well as games
+|                      | games that we are borrowing. |
+|                      | <b>4</b> Borrower clicks the option to view games that they are currently borrowing. |
+|                      | <b>5</b> System displays list of gamess with their game names, game descriptions, and the username of the previous game owner. |
+| <b>Exceptions</b>    | <b>2</b>  Borrower is not connected to the server. |
+|                      | <b>2.1</b> System will request borrowed game data from borrower's local filesystem. |
+|                      | <b>2.2</b> Go to step 3 |
+|                      | <b>4</b> If the borrower has no games that they are currently borrowing, |
+|                      | <b>4.1</b> Display an error message saying No games being borrowed found. |
+| <b>Test Class</b>    | BorrowingTest |
+|                      |
+| <u>Use Case 6.2</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | viewMyGamesBorrowedList |
+| <b>User Stories</b>  | 06.01.02 |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | Owner can view a list of games that they own which are currently being borrowed. |
+| <b>Trigger</b>       | Owner clicks the games owned option |
+| <b>Precondition</b>  | Owner is currently successfully authenticated to the server. |
+| <b>Postcondition</b> | On success, the owner's games which are currently being borrowed will be displayed. |
+| <b>BasicFlow</b>     | <b>1</b> Owner clicks the view games option. |
+|                      | <b>2</b> System requests corresponding data from the server.
+|                      | <b>3</b> System re-directs owner to view games menu. |
+|                      | <b>4</b> System displays a menu containing an option to view owned games as well as games
+|                      | games that we are borrowing. |
+|                      | <b>5</b> Owner clicks the option to view games that are currently being borrowed. |
+|                      | <b>6>/b> System redirects owner to a page containing a list of games currently
+|                      | being borrowed. |
+| <b>Exceptions</b>    | <b>1</b> Owner is not currently connected to the server |
+|                      | <b>1.1a</b> System will request the data from the owner's local file system.|
+|                      | <b>5</b> Owner currently has no games that are currently being borrowed, |
+|                      | <b>5.1</b> System displays a "no games found" error message. |
 | <b>Test Class</b>    | BorrowingTest |
 # Returning 
 | <u>Use Case 7.1</u>  |      |
