@@ -65,7 +65,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 
 
-| <u>Name</u>          | viewGame |
+| </u>Name</u>          | viewGame |
 | <b>User Stories</b>  | US 01.02.01   |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | to show a view of full report of his/her specified game |
