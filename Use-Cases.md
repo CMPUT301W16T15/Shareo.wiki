@@ -30,7 +30,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Goal</b>          | Owner adds a game to their games list with Name, Price per day, Key word, Description.|
 | <b>Trigger</b>       | Owner chooses the Add Game option |
 | <b>Precondition</b>  | Owner has authenticated successfully with the server. |
-| <b>Postcondition</b> | On success, the game is added to the owner's game list |
+| <b>Postcondition</b> | On success, the game is added to the owner's game list and server|
 | <b>BasicFlow</b>     | <b>1</b> Owner chooess Add Game option |
 |                      | <b>2</b> System prompts the owner for the game name, number of players, game genre, game keywords, price per day, game description |
 |                      | <b>3</b> Owner adds the game. |
@@ -66,6 +66,21 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 | <u>User Stories</u>  | US 01.02.01 |
 | -------------------- | ---- |
+| <b>Name</b>          | viewGameList   |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | view all his/her games with some details, such as name, price, genre and key word|
+| <b>Trigger</b>       | Owner wants to see his/her game inventory|
+| <b>Precondition</b>  | the owner has logged in |
+| <b>Postcondition</b> | On success, the owner can see a list of his/her games |
+| <b>BasicFlow</b>     | <b>1</b> Owner chooess the Inventory option |
+|                      | <b>2</b> System shows a listView of his/her games |
+|                      | <b>3</b> Owner can click one of his/her game for more details |
+| <b>Exceptions</b>    | <b>2a</b> Error on getting information from server |
+| <b>Test Class</b>    | TestviewGameList |
+
+
+| <u>User Stories</u>  | US 01.03.01 |
+| -------------------- | ---- |
 | <b>Name</b>          | viewGame   |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | to show a view of full report of his/her specified game |
@@ -74,8 +89,26 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Postcondition</b> | On success, the owner can see a view of his/her game |
 | <b>BasicFlow</b>     | <b>1</b> Owner chooess one game of his/her game list |
 |                      | <b>2</b> System shows all information of the chosen game |
-|                      | <b>3</b> Owner can click 'OK' to exit, back to game list |
+|                      | <b>3</b> Owner can click 'edit' to change game's description |
+|                      | <b>4</b> Owner can click 'Done' to exit, back to game list |
 | <b>Exceptions</b>    | <b>2a</b> Error on getting information from server |
+| <b>Test Class</b>    | TestviewGame |
+
+| <u>User Stories</u>  | US 01.04.01 |
+| -------------------- | ---- |
+| <b>Name</b>          | editGame   |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | Modify a game's information in owner's inventory, such as name,price per day, ect  |
+| <b>Trigger</b>       | Owner wants change information about a particular game in his inventory|
+| <b>Precondition</b>  | The game is in owner's inventory and server|
+| <b>Postcondition</b> | On success, the game's information has been updated to server.|
+|                      | The owner can see an updated game in his inventory|
+| <b>BasicFlow</b>     | <b>1</b> Owner navigates to viewGame screen, clicks edit option |
+|                      | <b>2</b> System returns specified game description page. |
+|                      | <b>3</b> Owner inputs new information,and click save  |
+|                      | <b>4</b> system confirms and updates the value to server |
+| <b>Exceptions</b>    | - Error on loading/savng information from server |
+|                      | - Owner inputs new information for the game,and  click save  |
 | <b>Test Class</b>    | TestviewGame |
 # User Profile
 
