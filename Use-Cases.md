@@ -23,7 +23,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Test Class</b>    | TestClassName |
 
 # Things
-| <u></u>  |      |
+| <u>Use Case 1.1</u>  |      |
+| -------------------- | ---- |
 | <b>Name</b>          | addGame |
 | <b>User Stories</b>  | US 01.01.01 , US 08.01.01  |
 | <b>Actors</b>        | Owner |
@@ -63,8 +64,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 
 
 
-| -------------------- | ---- |
-| <b>Name</b>          | viewGame |
+
+| <u>Name</u>          | viewGame |
 | <b>User Stories</b>  | US 01.02.01   |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | to show a view of full report of his/her specified game |
