@@ -28,7 +28,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 | <b>Name</b>          | addGame |
 | <b>User Stories</b>  | US 01.01.01 , US 08.01.01  |
 | <b>Actors</b>        | Owner |
-| <b>Goal</b>          | Owner adds a game to their games list with Name, price per day, description.|
+| <b>Goal</b>          | Owner adds a game to their games list with Name, Price per day, Key word, Description.|
 | <b>Trigger</b>       | Owner chooses the Add Game option |
 | <b>Precondition</b>  | Owner has authenticated successfully with the server. |
 | <b>Postcondition</b> | On success, the game is added to the owner's game list |
