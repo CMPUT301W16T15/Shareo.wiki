@@ -1,4 +1,4 @@
-### Things
+## Things
 
 US 01.01.01
 
@@ -20,7 +20,7 @@ US 01.05.01
 
 As an owner, I want to delete a card game in my inventory.
 
-==User profile==
+##User profile
 
 US 03.01.01
 
