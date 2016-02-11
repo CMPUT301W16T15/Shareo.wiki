@@ -7,4 +7,4 @@
 | Bid | A rate of money per hour, which is how borrowers signal their intent to borrow an item from an owner. |
 | Available | A status, indicating a game is available. |
 | Bidded | A status, indicating a game has bids on it. |
-| Borrowed | A status, indicating a game is being borrowed from an owner by a borrower. | 
+| Borrowed | A status, indicating a game is being borrowed from an owner by a borrower. |
