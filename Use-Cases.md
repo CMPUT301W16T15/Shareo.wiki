@@ -377,18 +377,18 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      |
 | <b>Primary Actor</b> | Owner |
 | <b>Goal</b>          | Owner can set a returned game to available. |
-| <b>Trigger</b>       | Owner selects the View Returned Games option. |
+| <b>Trigger</b>       | Owner selects the View Borrowed Games option. |
 | <b>Precondition</b>  | Owner has authenticated successfully with the server. |
 | <b>Postcondition</b> | On success, the returned game(s) status is changed to available. |
-| <b>Basic Flow</b>    | <b>1</b> Owner chooses the view returned games option. |
+| <b>Basic Flow</b>    | <b>1</b> Owner chooses the view borrowed games option. |
 |                      | <b>2</b> System requests corresponding data from the server. |
-|                      | <b>3</b> System re-directs owner to returned games list |
-|                      | <b>4</b>. System displays the list of returned game(s) after contacting server
-|                      | <b>5</b> Owner checkmarks all returned game(s) that he wants to set as available as "Mark |                      | as available" |
+|                      | <b>3</b> System re-directs owner to borrowed games list |
+|                      | <b>4</b>. System displays the list of borrowed game(s) after contacting server
+|                      | <b>5</b> Owner checkmarks all borrowed game(s) that he wants to set as available as "Mark |                      | as available" |
 |                      | <b>6</b> Owner clicks the save option.|
-|                      | <b>7</b> System changes the status of the returned game(s) from Returned to Available. |
-| <b>Exceptions</b>    | <b>2a</b> If the owner has no games whose status is listed as returned, |
-|                      | <b>2.1a</b> No returned games message is displayed |
+|                      | <b>7</b> System changes the status of the returned game(s) from Borrowed to Available. |
+| <b>Exceptions</b>    | <b>2a</b> If the owner has no games whose status is listed as borrowed, |
+|                      | <b>2.1a</b> No borrowed games message is displayed |
 |                      |
 |                      | <b>2b</b> :If the server cannot be contacted, then : |
 |                      | <b>2.1b</b> A "cannot connect to server" message is displayed |
