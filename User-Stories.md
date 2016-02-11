@@ -31,6 +31,7 @@ US 03.01.01
 
 As a user, I want a profile with a unique username and my contact information.
 
+
 US 03.02.01
 
 As a user, I want to modify the contact information in my profile.
