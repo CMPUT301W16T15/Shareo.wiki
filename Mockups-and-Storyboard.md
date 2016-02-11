@@ -1,0 +1,1 @@
+See mockups and storyboard PDFs in [mockups project directory](https://github.com/CMPUT301W16T15/Shareo/tree/master/docs/mockups).
