@@ -3,6 +3,9 @@
 US 01.01.01
 
 As an owner, I want to add a card game in my inventory, each denoted with a clear, suitable description.
+-try entering string in price
+-try adding with one blank field
+
 
 US 01.02.01
 
@@ -15,10 +18,13 @@ As an owner, I want to view one of my inventory, and its description and status.
 US 01.04.01
 
 As an owner, I want to modify a card game in my inventory.
+-try saving with one blank field 
+-try entering string in price
 
 US 01.05.01
 
 As an owner, I want to delete a card game in my inventory.
+-try canceling 
 
 ##Status
 US 02.01.01 
@@ -30,11 +36,15 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
 US 03.01.01
 
 As a user, I want a profile with a unique username and my contact information.
-
+-try an empty username or contact information
+-try an existing username
+-try non-numeric value in contact information field
 
 US 03.02.01
 
 As a user, I want to modify the contact information in my profile.
+-try blank field
+-try non-numeric value in contact information field
 
 US 03.03.01
 
