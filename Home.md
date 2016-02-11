@@ -4,3 +4,4 @@ Welcome to the Shareo wiki!
 * [User-Stories](https://github.com/CMPUT301W16T15/Shareo/wiki/User-Stories)
 * [Mockups and Storyboard](https://github.com/CMPUT301W16T15/Shareo/wiki/Mockups-and-Storyboard)
 * [Glossary](https://github.com/CMPUT301W16T15/Shareo/wiki/Glossary)
+* [Release Planning](https://github.com/CMPUT301W16T15/Shareo/wiki/Release-Planning)
