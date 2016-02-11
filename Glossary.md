@@ -1,4 +1,4 @@
-| Term | definition |
+| Term | Definition |
 | ---- | ---------- |
 | User | Anybody who has an account. |
 | Owner | A user who owns games. |
