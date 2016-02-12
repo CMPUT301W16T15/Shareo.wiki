@@ -216,7 +216,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>6.2</b> If borrower is now successful, go to step 7. |
 |                      | <b>7</b> If borrower has no search results, |
 |                      | <b>7.1</b> Display error message pertaining to no search results found. |
-| <b>Test Class</b>    | SearchUnborrowedGames |
+| <b>Test Class</b>    | SearchTest |
 |                      |
 | </u>Use Case 4.2</u> |      |
 | -------------------- | ---- |
@@ -246,7 +246,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>6.2</b> If owner is now successful, go to step 7. |
 |                      | <b>7</b> If owner has no search results, |
 |                      | <b>7.1</b> Display error message pertaining to no search results found. |
-| <b>Test Class</b>    | SearchBiddedGames |
+| <b>Test Class</b>    | SearchTest |
 # Bidding
 
 | <u>Use Case 5.1</u>  |      |
