@@ -62,7 +62,7 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>4.2</b> System stores the game on the owner's local system. |
 |                      | <b>4.3</b> System re-directs owners to his game list page. |
 | <b>Test Class</b>    | TestAddGame |
-
+https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/ThingsTest.java
 
 
 
@@ -186,6 +186,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>3</b> the User will be back to previous page if he/she clicks Done  |
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 | <b>Test Class</b>    | TestShowContact|
+https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/ProfileTest.java
+
 # Searching
 | </u>Use Case 4.1</u> |      |
 | -------------------- | ---- |
@@ -247,6 +249,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>7</b> If owner has no search results, |
 |                      | <b>7.1</b> Display error message pertaining to no search results found. |
 | <b>Test Class</b>    | SearchTest |
+https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/SearchTest.java
+
 # Bidding
 
 | <u>Use Case 5.1</u>  |      |
@@ -324,6 +328,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>5</b> Owner is returned to view of thing, with updated information. |
 | <b>Test Class</b>    | BiddingTest |
 
+https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BiddingTest.java
+
 # Borrowing
 | <u>Use Case 6.1</u>  |      |
 | -------------------- | ---- |
@@ -369,6 +375,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>5</b> Owner currently has no games that are currently being borrowed, |
 |                      | <b>5.1</b> System displays a "no games found" error message. |
 | <b>Test Class</b>    | BorrowingTest |
+
+https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BorrowingTest.java
 # Returning 
 | <u>Use Case 7.1</u>  |      |
 | -------------------- | ---- |
@@ -399,6 +407,8 @@ Here are all the use cases for our application. Tests for the use cases can be f
 |                      | <b>6b</b> If the owner is not connected to the internet after checking a game to be marked  |                      |  as available |
 |                      | <b>6.1b</b> The system will save the changes to the owner's local filesystem instead. |
 | <b>Test Class</b>    | ReturningTest |
+
+https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/ReturningTest.java
 
 # Offline Behavior
 See Usecase 1.1
