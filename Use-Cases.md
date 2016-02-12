@@ -214,7 +214,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>1.1</b> Retrieve corresponding game data from borrower's local filesystem. |
 |                      | <b>1.2</b> Go to step 3 |
 |                      | <b>6</b> If the borrower fails to select the view unborrowed games option or fails to filter  |                      | by additional criteria (such as view my games which have been bidded on), |
-|                      | <b>6.1</b> System displays error message that the borrower must select additional search                 |                      | criteria |
+|                      | <b>6.1</b> System displays error message saying Invalid Search |
 |                      | <b>6.2</b> If borrower is now successful, go to step 7. |
 |                      | <b>7</b> If borrower has no search results, |
 |                      | <b>7.1</b> Display error message pertaining to no search results found. |
@@ -243,7 +243,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Exceptions</b>    | <b>1</b> If owner is not currently connected to the internet, |
 |                      | <b>1.1</b> Retrieve corresponding game data from borrower's local filesystem. |
 |                      | <b>1.2</b> Go to step 3 |
-|                      | <b>6</b> If the owner fails to select the view bidded games option or fails to filter                      |                      | by additional crieteria(such as view games unborrowed games),
+|                      | <b>6</b> If the owner fails to select the view bidded games option or fails to filter                      |                      | by additional criteria(such as view games unborrowed games),
 |                      | <b>6.1</b> System displays error message that the owner must select valid search criteria. |
 |                      | <b>6.2</b> If owner is now successful, go to step 7. |
 |                      | <b>7</b> If owner has no search results, |
@@ -350,7 +350,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>2.1</b> System will request borrowed game data from borrower's local filesystem. |
 |                      | <b>2.2</b> Go to step 3 |
 |                      | <b>4</b> If the borrower has no games that they are currently borrowing, |
-|                      | <b>4.1</b> Display an error message saying No games being borrowed found. |
+|                      | <b>4.1</b> Display an error message saying no games found. |
 | <b>Test Class</b>    | BorrowingTest |
 |                      |
 | <u>Use Case 6.2</u>  |      |
@@ -373,7 +373,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Exceptions</b>    | <b>1</b> Owner is not currently connected to the server |
 |                      | <b>1.1a</b> System will request the data from the owner's local file system.|
 |                      | <b>5</b> Owner currently has no games that are currently being borrowed, |
-|                      | <b>5.1</b> System displays a "no games found" error message. |
+|                      | <b>5.1</b> System displays a "no games found" message. |
 | <b>Test Class</b>    | BorrowingTest |
 
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BorrowingTest.java
@@ -402,8 +402,8 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>2.1b</b> A "cannot connect to server" message is displayed |
 |                      | <b>2.2b</b> System will request owner's returned games from owner's local filesystem. |
 |                      | <b>2.3b</b> Go to step 3 
-|                      | <b>6a</b> If the owner clicks the save button without first checking any returned game(s) to |                      | marked as available, |
-|                      | <b>6.1a</b> The system notifies the owner that he must check a game to be marked as  |                      |                      | available to have any changes to be saved. |
+|                      | <b>6a</b> If the owner clicks the save button without first checking any returned game(s) to |                      | marked as available, then : |
+|                      | <b>6.1a</b> The system notifies the owner that he must make changes before pressing save.  |                      
 |                      | <b>6b</b> If the owner is not connected to the internet after checking a game to be marked  |                      |  as available |
 |                      | <b>6.1b</b> The system will save the changes to the owner's local filesystem instead. |
 | <b>Test Class</b>    | ReturningTest |
