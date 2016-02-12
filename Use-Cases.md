@@ -79,7 +79,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>2</b> System shows a listView of his/her games |
 |                      | <b>3</b> Owner can click one of his/her game for more details |
 | <b>Exceptions</b>    |  - Error on getting information from server |
-| <b>Test Class</b>    | TestViewGameList |
+| <b>Test Class</b>    | ThingsTest |
 
 
 | </u>Use Case 1.3</u> |      |
@@ -97,7 +97,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>4</b> Owner can click 'delete' to remove|
 |                      | <b>4</b> Owner can click 'Done' to exit, back to game list |
 | <b>Exceptions</b>    | - Error on getting information from server |
-| <b>Test Class</b>    | TestViewGame |
+| <b>Test Class</b>    | ThingsTest  |
 
 | </u>Use Case 1.4</u> |      |
 | -------------------- | ---- |
@@ -115,7 +115,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>4</b> system confirms and updates the value to server |
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - invalid inputs  |
-| <b>Test Class</b>    | TestEditGame |
+| <b>Test Class</b>    | ThingsTest  |
 
 | </u>Use Case 1.5</u> |      |
 | -------------------- | ---- |
@@ -134,7 +134,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - the game is renting  |
 |                      | - owner selects cancel  |
-| <b>Test Class</b>    | TestDeleteGame |
+| <b>Test Class</b>    | ThingsTest  |
 # User Profile
 | </u>Use Case 3.1</u> |      |
 | -------------------- | ---- |
@@ -152,7 +152,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - the username has been taken  |
 |                      | - invalid contact information  |
-| <b>Test Class</b>    | TestCreateProfile |
+| <b>Test Class</b>    | ProfileTest |
 
 | </u>Use Case 3.2</u> |      |
 | -------------------- | ---- |
@@ -170,7 +170,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - invalid contact information  |
 |                      | - users clicks cancel  |
-| <b>Test Class</b>    | TestEditProfile |
+| <b>Test Class</b>    | ProfileTest |
 
 | </u>Use Case 3.3</u> |      |
 | -------------------- | ---- |
@@ -185,7 +185,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>2</b> system shows its contact information |
 |                      | <b>3</b> the User will be back to previous page if he/she clicks Done  |
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
-| <b>Test Class</b>    | TestShowContact|
+| <b>Test Class</b>    | ProfileTest |
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/ProfileTest.java
 
 # Searching
