@@ -19,14 +19,14 @@ By Mar. 14
 - Bidding: borrower can bid, borrower can view list of bid items (05.01-02.01)
 - Bidding: owner can view list of things with bids, owner can view bids on one item (05.04-05.01)
 
-By Mar. 14
+By Mar. 21
 ---------
 - Bidding: owner can accept a bid (declining others), or decline a bid (05.06-07.01)
 - Borrowing: borrower can view list of borrowed. Owner can view list of borrowed. (06.01-02.01)
 - Returning: owner can set available from borrowed. (06.01.01)
 - Searching: exclude currently borrowed from search. (04.02.01)
 
-By Mar. 21
+By Mar. 28
 ---------
 - Bidding: owner notified of bid. (05.03.01)
 - Offline Behavior: owner can add offline (08.01.01)
