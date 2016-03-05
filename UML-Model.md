@@ -1,0 +1,1 @@
+See UML Model in [UML Model directory](https://github.com/CMPUT301W16T15/Shareo/tree/master/docs)
