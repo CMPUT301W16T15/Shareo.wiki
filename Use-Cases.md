@@ -134,7 +134,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - the game is renting  |
 |                      | - owner selects cancel  |
-| <b>Test Class</b>    | ThingsTest  |
+| <b>Test Class</b>    | DeleteGameTest  |
 # User Profile
 | </u>Use Case 3.1</u> |      |
 | -------------------- | ---- |
