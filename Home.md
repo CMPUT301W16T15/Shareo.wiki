@@ -6,3 +6,4 @@ Welcome to the Shareo wiki!
 * [Glossary](https://github.com/CMPUT301W16T15/Shareo/wiki/Glossary)
 * [Release Planning](https://github.com/CMPUT301W16T15/Shareo/wiki/Release-Planning)
 * [UML Model](https://github.com/CMPUT301W16T15/Shareo/wiki/UML-Model)
+* [Third Party Code](https://github.com/CMPUT301W16T15/Shareo/wiki/Third-Party-Code)
