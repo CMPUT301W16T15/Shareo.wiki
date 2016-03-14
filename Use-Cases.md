@@ -285,7 +285,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>BasicFlow</b>     | <b>1</b> User selects to see their bid history. |
 |                      | <b>2</b> System displays a list of all things with pending bids. |
 |                      | <b>3</b> User selects any thing, to see more detailed information. |
-| <b>Test Class</b>    | BiddingTest |
+| <b>Test Class</b>    | ViewUserBidsTest |
 
 | <u>Use Case 5.3</u>  |      |
 | -------------------- | ---- |
@@ -301,7 +301,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>3</b> System marks things that have new bids, unviewed by the owner. |
 |                      | <b>4</b> Owner selects a thing. |
 |                      | <b>5</b> System displays information about the item, and all bids placed on it. |
-| <b>Test Class</b>    | BiddingTest |
+| <b>Test Class</b>    | ViewMyThingBidsTest |
 
 | <u>Use Case 5.4</u>  |      |
 | -------------------- | ---- |
@@ -326,7 +326,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      |     <b>4.2.1</b> User whose bid is declined is notified. |
 |                      |     <b>4.2.2</b> Thing removes bid. |
 |                      | <b>5</b> Owner is returned to view of thing, with updated information. |
-| <b>Test Class</b>    | BiddingTest |
+| <b>Test Class</b>    | AcceptOrDeclineBidsTest |
 
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BiddingTest.java
 
@@ -351,7 +351,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>2.2</b> Go to step 3 |
 |                      | <b>4</b> If the borrower has no games that they are currently borrowing, |
 |                      | <b>4.1</b> Display an error message saying no games found. |
-| <b>Test Class</b>    | BorrowingTest |
+| <b>Test Class</b>    | viewBorrowedListTest |
 |                      |
 | <u>Use Case 6.2</u>  |      |
 | -------------------- | ---- |
@@ -374,7 +374,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>1.1a</b> System will request the data from the owner's local file system.|
 |                      | <b>5</b> Owner currently has no games that are currently being borrowed, |
 |                      | <b>5.1</b> System displays a "no games found" message. |
-| <b>Test Class</b>    | BorrowingTest |
+| <b>Test Class</b>    | viewMyGamesBorrowedListTest |
 
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BorrowingTest.java
 # Returning 
