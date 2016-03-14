@@ -1,0 +1,1 @@
+See Test Cases in [Test Case directory](https://github.com/CMPUT301W16T15/Shareo/tree/master/app/src/androidTest/java/cmput301w16t15/shareo)
