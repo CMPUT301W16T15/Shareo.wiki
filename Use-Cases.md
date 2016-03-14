@@ -79,7 +79,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>2</b> System shows a listView of his/her games |
 |                      | <b>3</b> Owner can click one of his/her game for more details |
 | <b>Exceptions</b>    |  - Error on getting information from server |
-| <b>Test Class</b>    | ThingsTest |
+| <b>Test Class</b>    | ViewGameListTest |
 
 
 | </u>Use Case 1.3</u> |      |
@@ -97,7 +97,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>4</b> Owner can click 'delete' to remove|
 |                      | <b>4</b> Owner can click 'Done' to exit, back to game list |
 | <b>Exceptions</b>    | - Error on getting information from server |
-| <b>Test Class</b>    | ThingsTest  |
+| <b>Test Class</b>    | ViewGameListTest  |
 
 | </u>Use Case 1.4</u> |      |
 | -------------------- | ---- |
@@ -115,7 +115,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>4</b> system confirms and updates the value to server |
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - invalid inputs  |
-| <b>Test Class</b>    | ThingsTest  |
+| <b>Test Class</b>    | EditGameTest  |
 
 | </u>Use Case 1.5</u> |      |
 | -------------------- | ---- |
