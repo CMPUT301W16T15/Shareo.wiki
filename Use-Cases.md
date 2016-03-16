@@ -412,3 +412,50 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 
 # Offline Behavior
 See Usecase 1.1
+
+
+| </u>Use Case 9.1</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | AddPicture |
+| <b>User Stories</b>  | 09.01.01<br>09.03.01<br>09.04.01 |
+| <b>Actors</b>        | Owner<br>Sysadmin |
+| <b>Goal</b>          | Add a photo to a game |
+| <b>Trigger</b>       | Owner clicks add button |
+| <b>Precondition</b>  | Owner is creating or editing game |
+| <b>Postcondition</b> | Anyone who can view the game can see the picture |
+| <b>BasicFlow</b>     | <b>1</b> Owner chooses game they want a picture on |
+|                      | <b>2</b> Owner chooses photo from photo gallery |
+|                      | <b>3</b> Picture is shrunk to be 65536 Bytes |
+|                      | <b>4</b> Owner confirms choice in picture |
+| <b>Exceptions</b>    | <b>2</b> Picture doesn't fit in app memory, then |
+|                      | <b>2.1</b> notify user to choose a smaller photo |
+| <b>Test Class</b>    | PhotoTest |
+
+| </u>Use Case 9.2</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | Delete Picture |
+| <b>User Stories</b>  | 09.02.01 |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | Delete a photo from a game |
+| <b>Trigger</b>       | Owner clicks delete button |
+| <b>Precondition</b>  | Owner is editing game |
+| <b>Postcondition</b> | Anyone who can view the game can no longer see picture |
+| <b>BasicFlow</b>     | <b>1</b> Owner chooses game they want to remove a photo from |
+|                      | <b>2</b> Owner clicks delete button |
+|                      | <b>4</b> Owner confirms change |
+| <b>Test Class</b>    | PhotoTest |
+
+| </u>Use Case 10.1</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | ChoosePickupLocation |
+| <b>User Stories</b>  | 10.01.01<br>09.02.01 |
+| <b>Actors</b>        | Owner<br>Borrower |
+| <b>Goal</b>          | Choose a pickup spot for borrowed game |
+| <b>Trigger</b>       | Owner accepts bid |
+| <b>Precondition</b>  | Owner wants to lend game out |
+| <b>Postcondition</b> | Borrower is notified of place to pick up game |
+| <b>BasicFlow</b>     | <b>1</b> Owner accepts a bid |
+|                      | <b>2</b> Owner chooses a location on a map |
+|                      | <b>3</b> Borrower is notified of bid acceptance |
+|                      | <b>4</b> Borrower can check map for where to pick it up |
+| <b>Test Class</b>    | GeolocationTest |
