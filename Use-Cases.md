@@ -413,6 +413,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 # Offline Behavior
 See Usecase 1.1
 
+#Pictures
 
 | </u>Use Case 9.1</u>  |      |
 | -------------------- | ---- |
@@ -444,6 +445,8 @@ See Usecase 1.1
 |                      | <b>2</b> Owner clicks delete button |
 |                      | <b>4</b> Owner confirms change |
 | <b>Test Class</b>    | PhotoTest |
+
+#Geolocation
 
 | </u>Use Case 10.1</u>  |      |
 | -------------------- | ---- |
