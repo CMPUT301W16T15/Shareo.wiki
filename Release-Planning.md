@@ -3,30 +3,51 @@ This is our target timeline for the main features.  It is subject to change as r
 By Feb. 22
 -------
 - Create MVC framework for application.
-- Things: add things, remove things, edit things, view list of things, view details of one thing. (01.01-05.01)
-- User Profile: profile, edit contact info, things link to owner's profile. (03.01-03.01)
+- Backend for Things: add things, remove things, edit things, view list of things, view details of one thing. (01.01-05.01)
+- Backend for User Profile: profile, edit contact info, and have things link to owner's profile. (03.01-03.01)
 
 By Feb. 29
 -------
-- Searching: specify keywords and find by description. (04.01.01)
+- Basic incomplete XML layouts for each activity/fragment
+- Frontend for Adding Things
+- Backend for Searching: specify keywords and find by description. (04.01.01)
 
 By Mar. 7
 --------
+- Photos in add game.
 - Status: available, bidded, borrowed (02.01.01)
     
 By Mar. 14
 ----------
-- Bidding: borrower can bid, borrower can view list of bid items (05.01-02.01)
-- Bidding: owner can view list of things with bids, owner can view bids on one item (05.04-05.01)
+- Frontend for Editing an existing game/profile
+- Bidding Frontend: borrower can bid, borrower can view list of bid items (05.01-02.01)
+- Bidding Frotnend: owner can view list of things with bids, owner can view bids on one item (05.04-05.01)
 
 By Mar. 21
 ---------
-- Bidding: owner can accept a bid (declining others), or decline a bid (05.06-07.01)
 - Borrowing: borrower can view list of borrowed. Owner can view list of borrowed. (06.01-02.01)
-- Returning: owner can set available from borrowed. (06.01.01)
-- Searching: exclude currently borrowed from search. (04.02.01)
+
+By Mar. 24
+----------
+Non-trivial requirement(s) on approval from your TA (added 2016-03-11) --> Fuzzy Search
+-Bidding: Borrower can bid through the UI.
+-Bidding: Borrower can cancel their bid through the UI.
+-Owner can remove their game
+-Owner can remove an image from their game
 
 By Mar. 28
 ---------
-- Bidding: owner notified of bid. (05.03.01)
+- Frontend for Bidding: owner notified of bid. (05.03.01) through the offers tab
+- Frontend for Bidding: owner can accept a bid (declining others), or decline a bid (05.06-07.01)
 - Offline Behavior: owner can add offline (08.01.01)
+
+By Apr. 2nd
+---------
+US 10.01.01 (added 2016-02-29)
+As an owner, I want to specify a geo location on a map of where to receive a thing when I accept a bid on the thing.
+US 10.02.01 (added 2016-02-29)
+As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.
+Ability to view profile of owner through seeing bids.
+- Returning: owner can set available from borrowed. (06.01.01)
+- Searching: exclude currently borrowed from search. (04.02.01)
+Espresso UI Tests
