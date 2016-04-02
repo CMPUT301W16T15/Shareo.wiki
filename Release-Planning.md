@@ -46,8 +46,17 @@ By Apr. 2nd
 US 10.01.01 (added 2016-02-29)
 As an owner, I want to specify a geo location on a map of where to receive a thing when I accept a bid on the thing.
 US 10.02.01 (added 2016-02-29)
+
+
 As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.
+
 Ability to view profile of owner through seeing bids.
+
+
 - Returning: owner can set available from borrowed. (06.01.01)
+
+
 - Searching: exclude currently borrowed from search. (04.02.01)
+
+
 Espresso UI Tests
