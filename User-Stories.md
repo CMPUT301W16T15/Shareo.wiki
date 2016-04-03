@@ -61,6 +61,8 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 
 US 04.01.01 As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
 
+Note: Our **WOW factor** is search.  Search is fuzzy and can be filtered by the following fields: description, name, category or owner.
+
 Try to test with a partial keyword.
 
 Try to test without any keywords
