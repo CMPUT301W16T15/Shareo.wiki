@@ -179,3 +179,11 @@ As an owner, I want to specify a geo location on a map of where to receive a thi
 
 US 10.02.01 (added 2016-02-29)
 As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.
+
+##Extra
+
+US 11.01.01
+As a user, I want to be able to search for games by things such as username, game name, and category.
+
+US 11.02.01
+As a user, I want to be able to search for things close but not exactly matching what i mean(Typos, punctuation).
