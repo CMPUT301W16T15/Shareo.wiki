@@ -44,7 +44,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-Multi State Toggle Button(https://github.com/jlhonora/multistatetogglebutton)
+### [Multi State Toggle Button]
+(https://github.com/jlhonora/multistatetogglebutton)
 used to handle states in our tab layout.
 The MIT License
 
@@ -68,7 +69,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-Espresso
+### [Espresso]
 https://google.github.io/android-testing-support-library/docs/espresso/
 
 Used for UI Tests
