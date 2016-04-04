@@ -124,17 +124,16 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | delete a game in owner's inventory |
 | <b>Trigger</b>       | Owner wants delete a game from his/her inventory|
-| <b>Precondition</b>  | The game is in owner's inventory and server|
+| <b>Precondition</b>  | The game is in owner's inventory and server and is not being lent to others |
 | <b>Postcondition</b> | On success, the game is delete from server.|
 |                      | the game is removed from owner's inventory|
-| <b>BasicFlow</b>     | <b>1</b> Owner navigates to viewGame screen, clicks delete option |
-|                      | <b>2</b> System need to confirms if the owner wants to delete or not |
-|                      | <b>3</b> Owner confirms  |
-|                      | <b>4</b> system deletes the game from server and inventory |
-| <b>Exceptions</b>    | - Error on loading/savng information from server |
-|                      | - the game is renting  |
-|                      | - owner selects cancel  |
-| <b>Test Class</b>    | DeleteGameTest  |
+| <b>BasicFlow</b>     | <b>1</b> Owner logs into the server. |
+|                      | <b>2</b> System displays a list of available games |
+|                      | <b>3</b> Owner clicks the game they are interested in deleting. |
+|                      | <b>4</b> system displays game information including a button to delete the game. |
+|                      | <b>5</b> Owner clicks the delete game button. |
+|                      | <b>6</b> The game no longer appears in the available tab. |
+| <b>Test Class</b>    | ModelTest, ThingsTest  |
 # User Profile
 | </u>Use Case 3.1</u> |      |
 | -------------------- | ---- |
