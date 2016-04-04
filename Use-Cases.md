@@ -119,7 +119,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>3</b> Owner inputs new information,and click save  |
 |                      | <b>4</b> system confirms and updates the value to server |
 | <b>Exceptions</b>    | <b>4.1</b> If the user is not connected to the internet, they can't edit the game and a dialog pops up saying as such. |
-| <b>Test Class</b>    | EditGameTest  |
+| <b>Test Class</b>    | ModelTest, ThingsTest |
 
 | </u>Use Case 1.5</u> |      |
 | -------------------- | ---- |
