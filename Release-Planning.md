@@ -57,7 +57,7 @@ As a borrower, I want to view the geo location of where to receive a thing I wil
 Ability to view profile of owner through seeing bids.
 - Returning: owner can set available from borrowed. (06.01.01)
 - Searching: exclude currently borrowed from search. (04.02.01)
-Espresso UI Tests
+- Espresso UI Tests
 
 By Apr. 4th 
 ---------
