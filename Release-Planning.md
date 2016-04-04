@@ -63,3 +63,15 @@ By Apr. 4th
 ---------
 - Final UML Diagram
 - 5 minute demo video of app
+
+By Apr. 11th
+---------
+-Caching layer for objects from elastic search (reduce bugs going into the future)
+
+By Apr. 18th
+---------
+-Chat room between owner and borrower of a game
+
+By Apr. 25th
+---------
+Give users passwords
