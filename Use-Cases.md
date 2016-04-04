@@ -267,10 +267,10 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>3</b> User selects the bids tab|
 |                      | <b>4</b> System displays a list of things they have bidded on, the description of the thing and the thing's owner.
 |                      |
-|                      | <b>5</b> User selects any thing from the list, to see more detailed information about the thing bidded on. |
+|                      | <b>5</b> User selects any thing from the list, to see more detailed information about the |                        |                      | thing bidded on. |
 | <b>Test Class</b>    | ModelTest, BidsUITest, some in BiddingTest  |
-
-|Use Case 5.3 and Use Case 4.2|
+|                      |
+|UC 5.3 UC 4.2|
 | -------------------- | ---- |
 | <b>Name</b>          | ViewMyThingBids |
 | <b>User Stories</b>  | 05.03.01, 05.04.01, 05.05.01 |
@@ -284,7 +284,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      | <b>4</b> Owner selects an offer. |
 |                      | <b>5</b> System displays information about the item including the bid amount and current top |                      | bid amount. |
 | <b>Test Class</b>    | ModelTest, OffersUITest, some in BiddingTest |
-
+|                      |
 | <u>Use Case 5.4</u>  |      |
 | -------------------- | ---- |
 | <b>Name</b>          | AcceptOrDeclineBids |
