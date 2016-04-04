@@ -71,15 +71,15 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Name</b>          | ViewGameList   |
 | <b>User Stories</b>  | US 01.02.01 |
 | <b>Actors</b>        | Owner |
-| <b>Goal</b>          | view all his/her games with some details, such as name, price, genre and key word|
+| <b>Goal</b>          | view all his/her games with some details, such as name, category, description|
 | <b>Trigger</b>       | Owner wants to see his/her game inventory|
 | <b>Precondition</b>  | the owner has logged in |
 | <b>Postcondition</b> | On success, the owner can see a list of his/her games |
-| <b>BasicFlow</b>     | <b>1</b> Owner chooess the Inventory option |
-|                      | <b>2</b> System shows a listView of his/her games |
-|                      | <b>3</b> Owner can click one of his/her game for more details |
-| <b>Exceptions</b>    |  - Error on getting information from server |
-| <b>Test Class</b>    | ViewGameListTest |
+| <b>BasicFlow</b>     | <b>1</b> Owner logs into the server. |
+|                      | <b>2</b> System displays a list of available, borrowed, and lent games |
+|                      | <b>3</b> Owner selects available, borrowed, or lent to view all of those games.|
+|                      | <b>3</b> System displays information about the games in each list including its name, description and owner  |
+| <b>Test Class</b>    | ModelTest, ThingsTest, LoginUITest |
 
 
 | </u>Use Case 1.3</u> |      |
