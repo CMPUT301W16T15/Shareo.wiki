@@ -197,28 +197,24 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      |
 | <b>Actors</b>        | Borrower |
 | <b>Goal</b>          | Borrower gets a list of unborrowed games. |
-| <b>Trigger</b>       | Borrower selects the search for games option |
+| <b>Trigger</b>       | Borrower selects the search option from the menu. |
 | <b>Precondition</b>  | Borrower has authenticated successfully to the server |
 | <b>Postcondition</b> | Borrower sees a list of unborrowed games |
-| <b>BasicFlow</b>     | <b>1</b> Borrower selects the search for games option |
+| <b>BasicFlow</b>     | <b>1</b> Borrower selects the search option from the menu. |
 |                      | <b>2</b> System gets data from the server. |
 |                      | <b>3</b> System re-directs borrower to a search menu  |
-|                      | <b>4</b> Borrower selects the view unborrowed games option |
-|                      | <b>5</b> Borrower may optionally additionally filter by
-|                      | Game name, game keywords, game type |
-|                      | <b>6</b> Borrower select the search option. |
-|                      | <b>7</b> System will retrieve filtered data |
-|                      | <b>8</b> Borrower can view all games unborrowed along with their name, description, game  
-|                      | type, owner username, number of players, and game status |
+|                      | <b>4</b> Borrower may optionally additionally filter by
+|                      | Game name, game description, game category, owner name |
+|                      | <b>5</b> Borrower enters in search information. |
+|                      | <b>6</b> System will retrieve filtered data |
+|                      | <b>7</b> Borrower can view all games unborrowed |
+|                      | <b>8</b> Borrower can click on the game for more information and to place a bid. |
 | <b>Exceptions</b>    | <b>1</b> If borrower is not currently connected to the internet, |
 |                      | <b>1.1</b> Retrieve corresponding game data from borrower's local filesystem. |
 |                      | <b>1.2</b> Go to step 3 |
-|                      | <b>6</b> If the borrower fails to select the view unborrowed games option or fails to filter  |                      | by additional criteria (such as view my games which have been bidded on), |
-|                      | <b>6.1</b> System displays error message saying Invalid Search |
-|                      | <b>6.2</b> If borrower is now successful, go to step 7. |
-|                      | <b>7</b> If borrower has no search results, |
-|                      | <b>7.1</b> Display error message pertaining to no search results found. |
-| <b>Test Class</b>    | SearchTest |
+|                      | <b>6</b> If borrower has no search results, |
+|                      | <b>6.1</b> Display error message pertaining to no search results found. |
+| <b>Test Class</b>    | ModelTest
 |                      |
 
 
