@@ -293,15 +293,14 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>User Stories</b>  | 05.03.01, 05.04.01, 05.05.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | View a list of all items that others have bid on. |
-| <b>Trigger</b>       | Owner selects to the things they have that are bid on. |
+| <b>Trigger</b>       | Owner selects the bids option from the menu. |
 | <b>Precondition</b>  | Owner wants to review bids placed by other users on their things. |
 | <b>Postcondition</b> | Owner is notified of new bids, and can view their bids. |
-| <b>BasicFlow</b>     | <b>1</b> Owner selects to see their things with bids. |
-|                      | <b>2</b> System displays a list of all things with bids. |
-|                      | <b>3</b> System marks things that have new bids, unviewed by the owner. |
-|                      | <b>4</b> Owner selects a thing. |
-|                      | <b>5</b> System displays information about the item, and all bids placed on it. |
-| <b>Test Class</b>    | ViewMyThingBidsTest |
+| <b>BasicFlow</b>     | <b>1</b> Owner selects the offers tab to see their things with bids. |
+|                      | <b>2</b> System displays a list of all things with offers. |
+|                      | <b>4</b> Owner selects an offer. |
+|                      | <b>5</b> System displays information about the item including the bid amount and current top bid amount. |
+| <b>Test Class</b>    | ModelTest, OffersUITest, some in BiddingTest |
 
 | <u>Use Case 5.4</u>  |      |
 | -------------------- | ---- |
@@ -329,7 +328,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      |     <b>4.2.1</b> User whose bid is declined is removed from the bids tab.|
 |                      |     <b>4.2.2</b> Thing removes bid. |
 |                      | <b>5</b> Offer is removed from Owner's offer tab. |
-| <b>Test Class</b>    | ModelTest, BidsUITest, some in BiddingTest |
+| <b>Test Class</b>    | ModelTest, OffersUITest, some in BiddingTest |
 
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BiddingTest.java
 
