@@ -282,7 +282,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>BasicFlow</b>     | <b>1</b> Owner selects the offers tab to see their things with bids. |
 |                      | <b>2</b> System displays a list of all things with offers. |
 |                      | <b>4</b> Owner selects an offer. |
-|                      | <b>5</b> System displays information about the item including the bid amount and current top bid amount. |
+|                      | <b>5</b> System displays information about the item including the bid amount and current top |                      | bid amount. |
 | <b>Test Class</b>    | ModelTest, OffersUITest, some in BiddingTest |
 
 | <u>Use Case 5.4</u>  |      |
