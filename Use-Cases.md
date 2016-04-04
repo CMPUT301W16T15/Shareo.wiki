@@ -178,14 +178,16 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>User Stories</b>  | US 03.03.01 |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | when a username is presented for a thing, show its contact information. |
-| <b>Trigger</b>       | User clicks on a username|
-| <b>Precondition</b>  | User has been successfully created|
-| <b>Postcondition</b> | On success, the user is able to use its contact information|
-| <b>BasicFlow</b>     | <b>1</b> User clicks on a username|
-|                      | <b>2</b> system shows its contact information |
-|                      | <b>3</b> the User will be back to previous page if he/she clicks Done  |
-| <b>Exceptions</b>    | - Error on loading/savng information from server |
-| <b>Test Class</b>    | ProfileTest |
+| <b>Trigger</b>       | User clicks on the username of the person whose profile they want to see |
+| <b>Precondition</b>  | User has authenticated successfully to the server. |
+| <b>Postcondition</b> | On success, the user is able to see the specified profile|
+| <b>BasicFlow</b>     | <b>1</b> User searches for a game and clicks on the game for more information
+|                      | <b>1.1a</b> User clicks on a game from the bids tab or the borrowed tab.
+|                      | <b>2</b> System displays additional information including a a button that links to the 
+|                      | profile of the specified person.
+|                      | <b>3</b> User clicks on a username through the button|
+|                      | <b>4</b> system shows the user's contact information |
+| <b>Test Class</b>    | ProfileUITest, ModelTest, ProfileTest |
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/ProfileTest.java
 
 # Searching
