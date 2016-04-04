@@ -462,3 +462,35 @@ See Usecase 1.1
 |                      | <b>3</b> Borrower is notified of bid acceptance |
 |                      | <b>4</b> Borrower can check map for where to pick it up |
 | <b>Test Class</b>    | GeolocationTest |
+
+#Extra
+
+| </u>Use Case 11.1</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | SearchByOtherFields |
+| <b>User Stories</b>  | 11.01.01 |
+| <b>Actors</b>        | User |
+| <b>Goal</b>          | Search by other fields in a game |
+| <b>Trigger</b>       | User clicks search tab |
+| <b>Precondition</b>  | User wants to search for games |
+| <b>Postcondition</b> | User able to search under specified field |
+| <b>BasicFlow</b>     | <b>1</b> User clicks search tab |
+|                      | <b>2</b> User selects what field they want to search by |
+|                      | <b>3</b> User types what information they want to be found |
+|                      | <b>4</b> List of games matching information is returned |
+| <b>Test Class</b>    | ModelTest |
+
+| </u>Use Case 11.2</u>  |      |
+| -------------------- | ---- |
+| <b>Name</b>          | FuzzySearch |
+| <b>User Stories</b>  | 11.02.01 |
+| <b>Actors</b>        | User |
+| <b>Goal</b>          | Search close to what information is typed in |
+| <b>Trigger</b>       | User clicks search tab |
+| <b>Precondition</b>  | User wants to search for games |
+| <b>Postcondition</b> | User finds results close to what they searched for |
+| <b>BasicFlow</b>     | <b>1</b> User clicks search tab |
+|                      | <b>2</b> User selects what field they want to search by |
+|                      | <b>3</b> User types what information they want to be found |
+|                      | <b>4</b> List of games closely matching information is returned |
+| <b>Test Class</b>    | ModelTest |
