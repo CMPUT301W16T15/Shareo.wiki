@@ -202,6 +202,34 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Test Class</b>    | ModelTest
 |                      |
 
+# Searching
+| </u>Use Case 4.3</u> |      |
+| -------------------- | ---- |
+| <b>Name</b>          | searchForBiddedGames |
+| <b>User Stories</b>  | US 04.03|
+|                      |
+| <b>Actors</b>        | Bidder |
+| <b>Goal</b>          | Bidder gets a list of his/her games that he's bidded on.|
+| <b>Trigger</b>       | Bidder selects the search for games option. |
+| <b>Precondition</b>  | Bidder has authenticated successfully to the server |
+| <b>Postcondition</b> | Bidder sees a list of games that they have bidded on. |
+| <b>BasicFlow</b>     | <b>1</b> Bidder selects the search option from the menu. |
+|                      | <b>2</b> System gets data from the server. |
+|                      | <b>3</b> System re-directs bidder to a search menu  |
+|                      | <b>4</b> Bidder may optionally additionally filter by
+|                      | Game name, game description, game category, owner name |
+|                      | <b>5</b> Bidder enters in search information. |
+|                      | <b>6</b> System will retrieve filtered data |
+|                      | <b>7</b> Bidder can view all relevant information including if they have been bidded on the game before or not(the circle will be yellow if the bidder has bidded on it else it will be green.)|
+|                      | <b>8</b> Bidder can click on the game for more information and to place a bid. |
+| <b>Exceptions</b>    | <b>1</b> If bidder is not currently connected to the internet, |
+|                      | <b>1.1</b> Retrieve corresponding game data from borrower's local filesystem. |
+|                      | <b>1.2</b> Go to step 3 |
+|                      | <b>6</b> If bidder has no search results, |
+|                      | <b>6.1</b> Display error message pertaining to no search results found. |
+| <b>Test Class</b>    | ModelTest
+|                      |
+
 
 # Bidding
 
