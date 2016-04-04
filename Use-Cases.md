@@ -137,7 +137,7 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
 |                      | - the username has been taken  |
 |                      | - invalid contact information  |
-| <b>Test Class</b>    | ProfileTest |
+| <b>Test Class</b>    | ProfileUITest, ProfileTest |
 
 | </u>Use Case 3.2</u> |      |
 | -------------------- | ---- |
