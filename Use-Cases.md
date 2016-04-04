@@ -160,17 +160,15 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>User Stories</b>  | US 03.02.01 |
 | <b>Actors</b>        | User |
 | <b>Goal</b>          | Allow user to modify his/her contact information |
-| <b>Trigger</b>       | User chooses Edit profile in setting|
-| <b>Precondition</b>  | User has been successfully created|
+| <b>Trigger</b>       | User chooses the profile option from the menu. 
+| <b>Precondition</b>  | User has been successfully authenticated to the server. |
 | <b>Postcondition</b> | On success, the user's profile is edited, contact information have been updated to server and setting.|
-| <b>BasicFlow</b>     | <b>1</b> User clicks Edit profile option in setting page|
+| <b>BasicFlow</b>     | <b>1</b> User clicks the profile option from the menu.|
 |                      | <b>2</b> User inputs new contact information, then clicks save or cancel |
 |                      | <b>3</b> system confirms and saves inputs to server, prompt successful (or something goes wrong) |
-|                      | <b>4</b> system redirect user to setting page |
 | <b>Exceptions</b>    | - Error on loading/savng information from server |
-|                      | - invalid contact information  |
-|                      | - users clicks cancel  |
-| <b>Test Class</b>    | ProfileTest |
+|                      | - invalid contact information including invalid email. |
+| <b>Test Class</b>    | ModelTest, ProfileUITest, ProfileTest |
 
 | </u>Use Case 3.3</u> |      |
 | -------------------- | ---- |
