@@ -309,24 +309,27 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>User Stories</b>  | 05.06.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | Accept a bid for one borrower, or refuse a borrower's bid. |
-| <b>Trigger</b>       | Owner selects an thing that another user has bid on. |
-| <b>Precondition</b>  | Owner wishes to lend a thing, or decline an offer. |
-| <b>Postcondition</b> | All affected users are notified of the result of their bid. |
-| <b>BasicFlow</b>     | <b>1</b> Owner selects a thing. |
-|                      | <b>2</b> System displays information, and a list of bids. |
-|                      | <b>3</b> Owner selects a bid. |
-|                      | <b>4</b> Owner hits accept or decline button. |
+| <b>Trigger</b>       | Owner selects the bids option. |
+| <b>Precondition</b>  | Owner is currently successfully authenticated to the server.|
+| <b>Postcondition</b> | Status of games change if accepted and get removed from bids if declined |
+| <b>BasicFlow</b>     | <b>1</b> Owner selects bids option. |
+|                      | <b>2</b> System displays information include a layout of tabs with Offers and Bids. |
+|                      | <b>3</b> Owner selects a specific offer from the offers tab. |
+|                      | <b>4</b> Owner hits accept offer or decline bid button. |
 |                      |   <b>4.1</b> Owner accepts bid. |
+|                      |   <b>4.1a</b> Owner can select a meeting place for the game to be picked up|
+|                      |   <b>4.1b</> User will be notified of the meeting place by clicking on a new game with
+|                      |   the borrowed tab.
 |                      |     <b>4.1.1</b> All bids other than the accepted bid are declined. |
-|                      |     <b>4.1.2</b> Users who had their bids declined are notified. |
-|                      |     <b>4.1.3</b> User with accepted bid is notified. |
+|                      |     <b>4.1.2</b> Users who had their bids have their bids removed from bids tab. |
+|                      |     <b>4.1.3</b> User with accepted bid is notified . |
 |                      |     <b>4.1.4</b> Thing changes status to borrowed. |
 |                      |     <b>4.1.5</b> Thing removes all bids on it. |
 |                      |   <b>4.2</b> Owner declines bid. |
-|                      |     <b>4.2.1</b> User whose bid is declined is notified. |
+|                      |     <b>4.2.1</b> User whose bid is declined is removed from the bids tab.|
 |                      |     <b>4.2.2</b> Thing removes bid. |
-|                      | <b>5</b> Owner is returned to view of thing, with updated information. |
-| <b>Test Class</b>    | AcceptOrDeclineBidsTest |
+|                      | <b>5</b> Offer is removed from Owner's offer tab. |
+| <b>Test Class</b>    | ModelTest, BidsUITest, some in BiddingTest |
 
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BiddingTest.java
 
