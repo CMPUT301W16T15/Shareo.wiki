@@ -88,16 +88,16 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>User Stories</b>  | US 01.03.01 |
 | <b>Actors</b>        | Owner |
 | <b>Goal</b>          | to show a view of full report of his/her specified game |
-| <b>Trigger</b>       | Owner wants to see more information about a particular game in a game list|
+| <b>Trigger</b>       | Owner wants to see more information about a particular game in a game list |
 | <b>Precondition</b>  | the game is in owner's inventory |
 | <b>Postcondition</b> | On success, the owner can see a view of his/her game |
-| <b>BasicFlow</b>     | <b>1</b> Owner chooess one game of his/her game list |
-|                      | <b>2</b> System shows all information of the chosen game |
-|                      | <b>3</b> Owner can click 'edit' to modify game's information |
-|                      | <b>4</b> Owner can click 'delete' to remove|
-|                      | <b>4</b> Owner can click 'Done' to exit, back to game list |
-| <b>Exceptions</b>    | - Error on getting information from server |
-| <b>Test Class</b>    | ViewGameListTest  |
+| <b>BasicFlow</b>     | <b>1</b> Owner logs into the server. |
+|                      | <b>2</b> System displays a list of available, borrowed, and lent games |
+|                      | <b>3</b> Owner clicks the game they are interested in viewing more information about. |
+|                      | <b>4</b> System displays game information including a button to save changes. |
+| <b>Exceptions</b>    | <b>3.1a</b> User not connected to server |
+|                      | <b>3.1b</b> System gets information from user's local file system, proceed to step 4.
+| <b>Test Class</b>    | ModelTest |
 
 | </u>Use Case 1.4</u> |      |
 | -------------------- | ---- |
