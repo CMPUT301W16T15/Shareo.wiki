@@ -104,17 +104,21 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Name</b>          | EditGame   |
 | <b>User Stories</b>  | US 01.04.01 |
 | <b>Actors</b>        | Owner |
-| <b>Goal</b>          | Modify a game's information in owner's inventory, such as name,price per day, ect  |
-| <b>Trigger</b>       | Owner wants change information about a particular game in his inventory|
-| <b>Precondition</b>  | The game is in owner's inventory and server|
-| <b>Postcondition</b> | On success, the game's information has been updated to server.|
-|                      | The owner can see an updated game in his inventory|
-| <b>BasicFlow</b>     | <b>1</b> Owner navigates to viewGame screen, clicks edit option |
-|                      | <b>2</b> System returns specified game description page. |
+| -------------------- | ---- |
+| <b>Name</b>          | DeleteGame   |
+| <b>User Stories</b>  | US 01.05.01 |
+| <b>Actors</b>        | Owner |
+| <b>Goal</b>          | delete a game in owner's inventory |
+| <b>Trigger</b>       | Owner wants to edit a game from his/her inventory|
+| <b>Precondition</b>  | The game is in owner's inventory and server and is not being lent to others |
+| <b>Postcondition</b> | On success, the game is edited in the server.|
+| <b>BasicFlow</b>     | <b>1</b> Owner logs into the server. |
+|                      | <b>2</b> System displays a list of available games |
+|                      | <b>3</b> Owner clicks the game they are interested in editing. |
+|                      | <b>4</b> System displays game information including a button to save changes. |
 |                      | <b>3</b> Owner inputs new information,and click save  |
 |                      | <b>4</b> system confirms and updates the value to server |
-| <b>Exceptions</b>    | - Error on loading/savng information from server |
-|                      | - invalid inputs  |
+| <b>Exceptions</b>    | <b>4.1</b> If the user is not connected to the internet, they can't edit the game and a dialog pops up saying as such. |
 | <b>Test Class</b>    | EditGameTest  |
 
 | </u>Use Case 1.5</u> |      |
