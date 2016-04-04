@@ -279,13 +279,16 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>User Stories</b>  | 05.02.01 |
 | <b>Actors</b>        | Borrower |
 | <b>Goal</b>          | View a list of all items bid upon. |
-| <b>Trigger</b>       | User selects their current bids. |
+| <b>Trigger</b>       | User selects the bids tab. |
 | <b>Precondition</b>  | User wants to review currently placed bids, that have not been declined. |
 | <b>Postcondition</b> | User can review their bids. |
-| <b>BasicFlow</b>     | <b>1</b> User selects to see their bid history. |
-|                      | <b>2</b> System displays a list of all things with pending bids. |
-|                      | <b>3</b> User selects any thing, to see more detailed information. |
-| <b>Test Class</b>    | ViewUserBidsTest |
+| <b>BasicFlow</b>     | <b>1</b> User selects the bids option from the menu. |
+|                      | <b>2</b> System displays a tabbed menu consisting of lists of offers and bids |
+|                      | <b>3</b> User selects the bids tab|
+|                      | <b>4</b> System displays a list of things they have bidded on, the description of the thing and the thing's owner.
+|                      |
+|                      | <b>5</b> User selects any thing from the list, to see more detailed information about the thing bidded on. |
+| <b>Test Class</b>    | ModelTest, BidsUITest, some in BiddingTest  |
 
 | <u>Use Case 5.3</u>  |      |
 | -------------------- | ---- |
