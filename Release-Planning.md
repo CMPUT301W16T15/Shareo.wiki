@@ -36,10 +36,10 @@ By Mar. 21
 By Mar. 24
 ----------
 Non-trivial requirement(s) on approval from your TA (added 2016-03-11) --> Fuzzy Search
--Bidding: Borrower can bid through the UI.
--Bidding: Borrower can cancel their bid through the UI.
--Owner can remove their game
--Owner can remove an image from their game
+- Bidding: Borrower can bid through the UI.
+- Bidding: Borrower can cancel their bid through the UI.
+- Owner can remove their game
+- Owner can remove an image from their game
 
 By Mar. 28
 ---------
