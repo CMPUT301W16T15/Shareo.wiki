@@ -66,12 +66,12 @@ By Apr. 4th
 
 By Apr. 11th
 ---------
--Caching layer for objects from elastic search (reduce bugs going into the future)
+- Caching layer for objects from elastic search (reduce bugs going into the future)
 
 By Apr. 18th
 ---------
--Chat room between owner and borrower of a game
+- Chat room between owner and borrower of a game
 
 By Apr. 25th
 ---------
-Give users passwords
+- Give users passwords
