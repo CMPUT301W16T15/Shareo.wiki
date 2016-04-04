@@ -262,16 +262,16 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Trigger</b>       | User selects a thing to bid on. |
 | <b>Precondition</b>  | User wishes to borrow a thing. |
 | <b>Postcondition</b> | The user's bid is submitted to the owner of the thing. |
-| <b>BasicFlow</b>     | <b>1</b> User selects a thing. |
-|                      | <b>2</b> User clicks the bid button. |
-|                      | <b>3</b> Prompt the user to enter a value, in $/hr. |
-|                      | <b>4</b> Accept the user bid. |
+| <b>BasicFlow</b>     | <b>1</b> User clicks the search option from the menu. |
+|                      | <b>2</b> User enters in information about the thing to be searched on. |
+|                      | <b>3</b> Systems displays search information about things available to be bidded on.
+|                      | <b>4</b> User clicks the thing to be bidded on to bring up a dialog |
+|                      | <b>5</b> User enters in a bid amount in $/hour. |
+|                      | <b>6</b> User clicks the bid button. |
 |                      | <b>5</b> Update thing's status to bidded. |
-| <b>Exceptions</b>    | <b>2</b> Thing is not available. |
+| <b>Exceptions</b>    | <b>2</b> Bid is too large |
 |                      | <b>2.1</b> System informs user of error. |
-|                      | <b>3</b> Value is non-numeric. |
-|                      | <b>3.1</b> System informs user of error. |
-| <b>Test Class</b>    | BiddingTest |
+| <b>Test Class</b>    | ModelTest, some in BiddingTest |
 
 | <u>Use Case 5.2</u>  |      |
 | -------------------- | ---- |
