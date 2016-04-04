@@ -385,28 +385,26 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 |                      |
 | <b>Primary Actor</b> | Owner |
 | <b>Goal</b>          | Owner can set a returned game to available. |
-| <b>Trigger</b>       | Owner selects the View Borrowed Games option. |
+| <b>Trigger</b>       | Owner selects the Lending Tab |
 | <b>Precondition</b>  | Owner has authenticated successfully with the server. |
 | <b>Postcondition</b> | On success, the returned game(s) status is changed to available. |
-| <b>Basic Flow</b>    | <b>1</b> Owner chooses the view borrowed games option. |
+| <b>Basic Flow</b>    | <b>1</b> Owner clicks the lending tab. |
 |                      | <b>2</b> System requests corresponding data from the server. |
-|                      | <b>3</b> System re-directs owner to borrowed games list |
-|                      | <b>4</b>. System displays the list of borrowed game(s) after contacting server
-|                      | <b>5</b> Owner checkmarks all borrowed game(s) that he wants to set as available as "Mark |                      | as available" |
-|                      | <b>6</b> Owner clicks the save option.|
-|                      | <b>7</b> System changes the status of the returned game(s) from Borrowed to Available. |
-| <b>Exceptions</b>    | <b>2a</b> If the owner has no games whose status is listed as borrowed, |
-|                      | <b>2.1a</b> No borrowed games message is displayed |
+|                      | <b>3</b> System re-directs owner to lent games list. |
+|                      | <b>4</b>. System displays the list of lent game(s) after contacting server
+|                      | <b>5</b> Owner selects the lent game from the list. |
+|                      | <b>6</b> Owner clicks the return game option.|
+|                      | <b>7</b> System changes the status of the returned game(s) from Lent to Available. |
+|                      | <b>7.1</b> The available game will now appear in the user's available tab. |
+| <b>Exceptions</b>    | <b>2a</b> If the owner has no games whose status is listed as lent to others, |
+|                      | <b>2.1a</b> No lent games will be displayed. |
 |                      |
 |                      | <b>2b</b> :If the server cannot be contacted, then : |
-|                      | <b>2.1b</b> A "cannot connect to server" message is displayed |
-|                      | <b>2.2b</b> System will request owner's returned games from owner's local filesystem. |
-|                      | <b>2.3b</b> Go to step 3 
-|                      | <b>6a</b> If the owner clicks the save button without first checking any returned game(s) to |                      | marked as available, then : |
-|                      | <b>6.1a</b> The system notifies the owner that he must make changes before pressing save.  |                      
-|                      | <b>6b</b> If the owner is not connected to the internet after checking a game to be marked  |                      |  as available |
+|                      | <b>2.1b</b> System will request owner's returned games from owner's local filesystem. |
+|                      | <b>2.2b</b> Go to step 3                      
+|                      | <b>6b</b> If the owner is not connected to the internet after returning a game |                      |  
 |                      | <b>6.1b</b> The system will save the changes to the owner's local filesystem instead. |
-| <b>Test Class</b>    | ReturningTest |
+| <b>Test Class</b>    |
 
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/ReturningTest.java
 
