@@ -336,45 +336,42 @@ https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/jav
 | <b>Name</b>          | viewBorrowedList |
 | <b>User Stories</b>  | 06.01.01 |
 | <b>Actors</b>        | Borrower |
-| <b>Goal</b>          | Borrower can view a list of games that they are currently borrowing. |
-| <b>Trigger</b>       | Borrower clicks the borrowing games option |
+| <b>Goal</b>          | Borrower can view a list of games that they are currently borrowing from others. |
+| <b>Trigger</b>       | Borrower clicks the borrowing option |
 | <b>Precondition</b>  | Borrower is currently successfully authenticated to the server. |
 | <b>Postcondition</b> | On success, the borrowed game(s) will be displayed. |
-| <b>BasicFlow</b>     | <b>1</b> Borrower clicks the view games option. |
+| <b>BasicFlow</b>     | <b>1</b> Borrower logs into the server. |
 |                      | <b>2</b> System requests corresponding data from the server.
-|                      | <b>3</b> System displays a menu containing an option to view owned games as well as games
-|                      | games that we are borrowing. |
-|                      | <b>4</b> Borrower clicks the option to view games that they are currently borrowing. |
-|                      | <b>5</b> System displays list of gamess with their game names, game descriptions, and the username of the previous game owner. |
+|                      | <b>3</b> System re-directs owner to a tabbed menu containing Available, Borrowing, Lending.
+|                      | <b>4</b> Borrower clicks the borrowing tab. |
+|                      | <b>5</b> System displays list of borrowed games with their game names, game descriptions, and the username of the game owner. |
 | <b>Exceptions</b>    | <b>2</b>  Borrower is not connected to the server. |
 |                      | <b>2.1</b> System will request borrowed game data from borrower's local filesystem. |
 |                      | <b>2.2</b> Go to step 3 |
 |                      | <b>4</b> If the borrower has no games that they are currently borrowing, |
-|                      | <b>4.1</b> Display an error message saying no games found. |
-| <b>Test Class</b>    | viewBorrowedListTest |
+|                      | <b>4.1</b> No borrowed games will be displayed. |
+| <b>Test Class</b>    | BorrowingUITest |
 |                      |
 | <u>Use Case 6.2</u>  |      |
 | -------------------- | ---- |
 | <b>Name</b>          | viewMyGamesBorrowedList |
 | <b>User Stories</b>  | 06.01.02 |
 | <b>Actors</b>        | Owner |
-| <b>Goal</b>          | Owner can view a list of games that they own which are currently being borrowed. |
-| <b>Trigger</b>       | Owner clicks the games owned option |
+| <b>Goal</b>          | Owner can view a list of games that they own which are currently being borrowed by others. |
+| <b>Trigger</b>       | Owner clicks the Lending tab. |
 | <b>Precondition</b>  | Owner is currently successfully authenticated to the server. |
-| <b>Postcondition</b> | On success, the owner's games which are currently being borrowed will be displayed. |
-| <b>BasicFlow</b>     | <b>1</b> Owner clicks the view games option. |
+| <b>Postcondition</b> | On success, the owner's games which are currently being borrowed by others will be displayed. |
+| <b>BasicFlow</b>     | <b>1</b> Owner logs in to server. |
 |                      | <b>2</b> System requests corresponding data from the server.
-|                      | <b>3</b> System re-directs owner to view games menu. |
-|                      | <b>4</b> System displays a menu containing an option to view owned games as well as games
-|                      | games that we are borrowing. |
-|                      | <b>5</b> Owner clicks the option to view games that are currently being borrowed. |
-|                      | <b>6>/b> System redirects owner to a page containing a list of games currently
+|                      | <b>3</b> System re-directs owner to a tabbed menu containing Available, Borrowing, Lending. 
+|                      | <b>4</b> Owner clicks the option to view games that are currently being borrowed. |
+|                      | <b>5>/b> System redirects owner to a page containing a list of games currently
 |                      | being borrowed. |
 | <b>Exceptions</b>    | <b>1</b> Owner is not currently connected to the server |
 |                      | <b>1.1a</b> System will request the data from the owner's local file system.|
-|                      | <b>5</b> Owner currently has no games that are currently being borrowed, |
-|                      | <b>5.1</b> System displays a "no games found" message. |
-| <b>Test Class</b>    | viewMyGamesBorrowedListTest |
+|                      | <b>5</b> Owner currently has no games that are currently being borrowed by others |
+|                      | <b>5.1</b> No games will be displayed.. |
+| <b>Test Class</b>    | LendingUITest  |
 
 https://github.com/CMPUT301W16T15/Shareo/blob/master/src/app/src/androidTest/java/cmput301w16t15/shareo/BorrowingTest.java
 # Returning 
