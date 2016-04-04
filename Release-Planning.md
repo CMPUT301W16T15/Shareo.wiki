@@ -59,7 +59,9 @@ Ability to view profile of owner through seeing bids.
 - Searching: exclude currently borrowed from search. (04.02.01)
 Espresso UI Tests
 
-By April 4th 
+By Apr. 4th 
 ---------
+
 -Final UML Diagram
+
 -5 minute demo video of app
