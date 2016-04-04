@@ -61,5 +61,5 @@ Espresso UI Tests
 
 By April 4th 
 ---------
-Final UML Diagram
-5 minute demo video of app
+-Final UML Diagram
+-5 minute demo video of app
